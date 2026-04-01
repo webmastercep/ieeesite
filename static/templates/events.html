@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2 class="uk-text-center">EVENTS</h3>
+<div class="event-container uk-align-center">
+    <div class="uk-grid-small uk-child-width-1-2@s uk-child-width-1-3@m uk-text-center uk-margin-small-right" uk-grid>
+        {% for item in event %}
+        <div>
+            <div class="uk-card uk-card-default">
+                <div class="uk-card-media-top">
+                    <img src="{{item.image.url}}" alt="" width="100%">
+                </div>
+                <div class="uk-card-body">
+                    <h6 class="uk-card-title">{{item.name}}</h6>
+                    <p>{{item.short_des}}</p>
+                    <a href="events/{{item.id}}"><h5 class="uk-text-bolder">Learn more</h5></a>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

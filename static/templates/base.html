@@ -1,0 +1,155 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="keywords" content="ieee cep,ieee ce poonjar,ieeesbcep,ieee,cep,ieee chapter of college of engineering poonjar,college of engineering poonjar,ieee students branch">
+        <title>IEEE SB POONJAR</title>
+        <link rel="stylesheet" href="{% static 'uikit/css/uikit.min.css' %}">
+        <link rel="stylesheet" href="{% static 'uikit/css/uikit-rtl.min.css' %}">
+        <link rel="stylesheet" href="{% static 'css/master.css' %}">
+        <script src="{% static 'uikit/js/uikit.min.js' %}"></script>
+        <script src="{% static 'uikit/js/uikit-icons.min.js' %}"></script>
+        <script src="{% static 'js/lottie.min.js' %}"></script>
+    </head>
+    <body>
+        <nav class="uk-navbar-container" style="background-color: rgb(1, 26, 40);">
+            <div class="uk-container">
+                <div uk-navbar>
+                    <div class="uk-navbar-left">
+                        <a class="uk-navbar-item uk-logo" href="/" aria-label="Back to Home"><img src="{% static 'images/logo_white.png' %}" id="logo"></a>
+                    </div>
+
+                    <div class="uk-navbar-right">
+                        <ul class="uk-navbar-nav" id="nav-menu">
+                            <li class="uk-visible@m"><a href="/" class="uk-text-decoration-none" style="color:white">HOME</a></li>
+                            <li class="uk-visible@m">
+                                <div style="color:white;margin-top: 27px;cursor: pointer;">COMMUNITIES</div>
+                                <div class="uk-navbar-dropdown">
+                                    <ul class="uk-nav uk-navbar-dropdown-nav">
+                                        <li><a href="https://www.comsoc.org/" class="uk-link-reset">ComSoc</a></li>
+                                        <li><a href="https://www.computer.org/" class="uk-link-reset" target="_blank">Computer Society</a></li>
+                                        <li><a href="https://signalprocessingsociety.org/" class="uk-link-reset" target="_blank">Signal Processing Society</a></li>
+                                	    <li><a href="https://wie.ieee.org/" class="uk-link-reset">WIE</a></li>
+                                	    <li><a href="https://sight.ieee.org/" class="uk-link-reset">IEEE SIGHT</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="uk-visible@m"><a href="/events" class="uk-text-decoration-none" style="color:white">EVENTS</a></li>
+                            <li class="uk-visible@m">
+                                <div style="color:white;margin-top: 27px;cursor: pointer;">IEEE RESOURCES</div>
+                                <div class="uk-navbar-dropdown">
+                                    <ul class="uk-nav uk-navbar-dropdown-nav">
+                                        <li><a href="https://www.ieee.org/" target="_blank">IEEE</a></li>
+                                        <li><a href="https://ieee-link.org/" target="_blank">IEEE LINK</a></li>
+                                        <li><a href="https://spectrum.ieee.org/" target="_blank">IEEE Spectrum</a></li>
+                                        <li><a href="https://ieeextreme.org/" target="_blank">IEEE Xtreme</a></li>
+                                        <li><a href="https://ieeekerala.org/" target="_blank">IEEE Kerala Section</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="uk-visible@m"><a href="/execom" class="uk-text-decoration-none" style="color:white">EXECOM</a></li>
+                            <li class="uk-visible@m"><a href="/blog" class="uk-text-decoration-none" style="color:white">BLOG</a></li>
+                            <li class="uk-hidden@m">
+                                <a class="uk-navbar-toggle" href="#" uk-toggle="target: #offcanvas-overlay">
+                                    <img src="{% static 'images/list.svg' %}" alt="" width="50px">
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div id="offcanvas-overlay" uk-offcanvas="overlay: true">
+            <div class="uk-offcanvas-bar">
+                <button class="uk-offcanvas-close" type="button" uk-close id="close"></button>
+                <ul class="uk-list">
+                    <li class="uk-margin-large-left uk-text-default" style="color:white"><a href="/" class="uk-link-active uk-text-decoration-none">HOME</a></li>
+                </ul>
+                <ul uk-accordion>
+                    <li>
+                        <a class="uk-accordion-title uk-text-default" href="#">COMMUNITIES</a>
+                        <div class="uk-accordion-content">
+                            <ul class="uk-list uk-margin-large-left">
+                                <li><a href="https://www.comsoc.org/" class="uk-link-reset">ComSoc</a></li>
+                                <li><a href="https://www.computer.org/" class="uk-link-reset" target="_blank">Computer Society</a></li>
+                                <li><a href="https://signalprocessingsociety.org/" class="uk-link-reset" target="_blank">Signal Processing Society</a></li>
+                                <li><a href="https://wie.ieee.org/" class="uk-link-reset" target="_blank">WIE</a></li>
+                                <li><a href="https://sight.ieee.org/" class="uk-link-reset" target="_blank">IEEE SIGHT</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="uk-list">
+                    <li class="uk-margin-large-left uk-text-default"><a href="/events" class="uk-link-active uk-text-decoration-none">EVENTS</a></li>
+                </ul>
+
+                <ul uk-accordion>
+                    <li>
+                        <a class="uk-accordion-title uk-text-default" href="#">IEEE RESOURCES</a>
+                        <div class="uk-accordion-content">
+                            <ul class="uk-list uk-margin-large-left">
+                                <li><a href="https://www.ieee.org/" target="_blank">IEEE</a></li>
+                                <li><a href="https://ieee-link.org/" target="_blank">IEEE LINK</a></li>
+                                <li><a href="https://spectrum.ieee.org/" target="_blank">IEEE Spectrum</a></li>
+                                <li><a href="https://ieeextreme.org/" target="_blank">IEEE Xtreme</a></li>
+                                <li><a href="https://ieeekerala.org/" target="_blank">IEEE Kerala Section</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+
+                <ul class="uk-list">
+                    <li class="uk-margin-large-left uk-text-default"><a href="/execom" class="uk-link-active uk-text-decoration-none">EXECOM</a></li>
+                    <li class="uk-margin-large-left uk-text-default"><a href="/blog" class="uk-link-active uk-text-decoration-none">BLOG</a></li>
+                </ul>
+            </div>
+        </div>
+
+        {% block content %}
+
+        {% endblock %}
+
+        <footer class="uk-grid-collapse uk-margin-medium-top" uk-grid>
+            <div class="uk-width-1-2@s" id="foot1">
+                <img src="{% static 'images/logo_white.png' %}" width="300px" class="uk-margin-medium-left uk-margin-large-top" id="logo-bottom">
+                <h3 class="uk-margin-large-left">Want to be an IEEE member?<br>Get started <a href="https://www.ieee.org/membership/join/index.html?WT.mc_id=hc_join" target="_blank" id="joinlink">here</a></h3>
+                <h4 class="uk-margin-large-left">Contact Us</h4>
+                <h5 class="uk-margin-large-left" id="adress">IEEE Student Branch,<br>College of Engineering Poonjar,<br>Poonjar Thekkekara (P.O),<br>Kottayam (Dt.),<br>Kerala,<br>PIN: 686582</h5>                    
+            </div>
+            <div class="uk-width-1-2@s" id="foot2">
+                <h3 class="uk-text-center uk-margin-large-top h-follow">Follow Us</h3>
+                <div class="uk-flex uk-flex-center">
+                    <a href="https://www.instagram.com/ieeesbcep/" class="uk-margin-medium-right" target="_blank"><img src="{% static 'images/instagram.svg' %}" alt="" id="follow"></a>
+                    <a href="#" class="uk-margin-medium-right"><img src="{% static 'images/facebook.svg' %}" alt="" id="follow"></a>
+                    <a href="https://www.linkedin.com/company/ieee-sb-ce-poonjar/" class="uk-margin-medium-right" target="_blank"><img src="{% static 'images/linkedin.svg' %}" alt="" id="follow"></a>
+                    <a href="#"><img src="{% static 'images/youtube.svg' %}" alt="" id="follow"></a>
+                </div>
+                <hr class="uk-margin-large-top">
+                <h3 class="uk-text-center uk-margin-small-top h-follow">IEEE Important Links</h3>
+                <div class="uk-flex uk-flex-around">
+                    <ul class="uk-list uk-margin-small-right uk-margin-medium-left f-links f-links-ma">
+                        <li><a href="https://www.ieee.org/" target="_blank" id="imp-links"> IEEE</a></li>
+                        <li><a href="https://www.ieeer10.org/" target="_blank" id="imp-links">IEEE Region 10</a></li>
+                        <li><a href="https://ieeekerala.org/" target="_blank" id="imp-links">IEEE Kerala Section</a></li>
+                        
+                    </ul>
+
+                    <ul class="uk-list uk-margin-small-top k-list uk-margin-small-left uk-margin-small-right f-links">
+                        <li><a href="https://ieeexplore.ieee.org/" target="_blank" id="imp-links">IEEE Xplore Digital Library</a></li>
+                        <li><a href="https://ieee-collabratec.ieee.org/" target="_blank" id="imp-links">IEEE Collabratec</a></li>
+                        <li><a href="https://spectrum.ieee.org/" target="_blank" id="imp-links">IEEE Spectrum Online</a></li>
+                    </ul>        
+                </div>
+            </div>
+	  <div class="dev uk-text-center">
+                <h5>
+                    Designed & Developed by <a href="https://www.linkedin.com/in/amal-c-thomas-9aa505272/" target="_blank">AMAL C THOMAS</a><br>
+                    Copyright &#169 2025 IEEE SB CEP all right reserved.
+                </h5>
+            </div>
+        </footer>
+        <script src="{% static 'js/myscript.js' %}"></script>
+    </body>
+</html>

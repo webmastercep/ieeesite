@@ -1,0 +1,294 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="keywords" content="ieee cep,ieee ce poonjar,ieeesbcep,ieee,cep,ieee chapter of college of engineering poonjar,college of engineering poonjar,ieee students branch">
+        <title>IEEE SB POONJAR</title>
+        <link rel="stylesheet" href="{% static 'uikit/css/uikit.min.css' %}">
+        <link rel="stylesheet" href="{% static 'uikit/css/uikit-rtl.min.css' %}">
+        <link rel="stylesheet" href="{% static 'css/master.css' %}">
+        <script src="{% static 'uikit/js/uikit.min.js' %}"></script>
+        <script src="{% static 'uikit/js/uikit-icons.min.js' %}"></script>
+        <script src="{% static 'js/lottie.min.js' %}"></script>
+    </head>
+    <body>
+        <div class="uk-position-relative uk-inline" id="sec1">
+            <video width="100%" muted autoplay loop playsinline poster="{% static 'images/earth.jpg' %}" id="vid">
+                <source src="{% static 'images/earth.jpg' %}">
+            </video>
+            <div class="uk-position-top">
+                <nav class="uk-navbar-container uk-navbar-transparent">
+                    <div class="uk-container">
+                        <div uk-navbar>
+                            <div class="uk-navbar-left">
+                                <a class="uk-navbar-item uk-logo" href=" " aria-label="Back to Home"><img src="{% static 'images/logo_white.png' %}" id="logo"></a>
+                            </div>
+
+                            <div class="uk-navbar-right">
+                                <ul class="uk-navbar-nav" id="nav-menu">
+                                    <li class="uk-visible@m"><a href="/" class="uk-text-decoration-none" style="color:white">HOME</a></li>
+                                    <li class="uk-visible@m">
+                                        <div style="color:white;margin-top: 27px;cursor: pointer;">COMMUNITIES</div>
+                                        <div class="uk-navbar-dropdown">
+                                            <ul class="uk-nav uk-navbar-dropdown-nav">
+                                                <li><a href="https://www.comsoc.org/" target="_blank">ComSoc</a></li>
+                                                <li><a href="https://www.computer.org/" target="_blank">Computer Society</a></li>
+                                                <li><a href="https://signalprocessingsociety.org/" target="_blank">Signal Processing Society</a></li>
+                                                <li><a href="https://wie.ieee.org/" target="_blank">IEEE WIE</a></li>
+                                                <li><a href="https://sight.ieee.org/" target="_blank">IEEE SIGHT</a></li>
+                                            </ul>
+                                        </div>
+                                    </li>
+                                    <li class="uk-visible@m"><a href="/events" class="uk-text-decoration-none" style="color:white">EVENTS</a></li>
+                                    <li class="uk-visible@m">
+                                        <div style="color:white;margin-top: 27px;cursor: pointer;">IEEE RESOURCES</div>
+                                        <div class="uk-navbar-dropdown">
+                                            <ul class="uk-nav uk-navbar-dropdown-nav">
+                                                <li><a href="https://www.ieee.org/" target="_blank">IEEE</a></li>
+                                                <li><a href="https://ieee-link.org/" target="_blank">IEEE LINK</a></li>
+                                                <li><a href="https://spectrum.ieee.org/" target="_blank">IEEE Spectrum</a></li>
+                                                <li><a href="https://ieeextreme.org/" target="_blank">IEEE Xtreme</a></li>
+                                                <li><a href="https://ieeekerala.org/" target="_blank">IEEE Kerala Section</a></li>
+                                            </ul>
+                                        </div>
+                                    </li>
+                                    <li class="uk-visible@m"><a href="/execom" class="uk-text-decoration-none" style="color:white">EXECOM</a></li>
+                                    <li class="uk-visible@m"><a href="/blog" class="uk-text-decoration-none" style="color:white">BLOG</a></li>
+                                    <li class="uk-hidden@m">
+                                        <a class="uk-navbar-toggle" href="#" uk-toggle="target: #offcanvas-overlay">
+                                            <img src="{% static 'images/list.svg' %}" alt="" width="50px">
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+
+                
+            </div>
+            <div class="uk-overlay uk-position-center-left uk-margin-small-right" id="qu">
+                <p>ADVANCING TECHNOLOGY FOR <br>HUMANITY</p>
+            </div>
+            <div id="offcanvas-overlay" uk-offcanvas="overlay: true">
+                <div class="uk-offcanvas-bar">
+                    <button class="uk-offcanvas-close" type="button" uk-close id="close"></button>
+                    <ul class="uk-list uk-margin-large-left">
+                        <li><a href="/" class="uk-text-decoration-none" style="color:white">HOME</a></li>
+                    </ul>
+                    <ul uk-accordion>
+                        <li>
+                            <a class="uk-accordion-title uk-text-default" href="#">COMMUNITIES</a>
+                            <div class="uk-accordion-content">
+                                <ul class="uk-list uk-margin-large-left">
+                                    <li><a href="https://www.comsoc.org/" class="uk-link-reset" target="_blank">ComSoc</a></li>
+                                    <li><a href="https://www.computer.org/" class="uk-link-reset" target="_blank">Computer Society</a></li>
+                                    <li><a href="https://signalprocessingsociety.org/" class="uk-link-reset" target="_blank">Signal Processing Society</a></li>
+                                    <li><a href="https://wie.ieee.org/" class="uk-link-reset" target="_blank">WIE</a></li>
+                                    <li><a href="https://sight.ieee.org/" class="uk-link-reset" target="_blank">IEEE SIGHT</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                    <ul class="uk-list">
+                        <li class="uk-margin-large-left uk-text-default"><a href="/events" class="uk-link-active uk-text-decoration-none">EVENTS</a></li>
+                    </ul>
+
+                    <ul uk-accordion>
+                        <li>
+                            <a class="uk-accordion-title uk-text-default" href="#">IEEE RESOURCES</a>
+                            <div class="uk-accordion-content">
+                                <ul class="uk-list uk-margin-large-left">
+                                    <li><a href="https://www.ieee.org/" target="_blank">IEEE</a></li>
+                                    <li><a href="https://ieee-link.org/" target="_blank">IEEE LINK</a></li>
+                                    <li><a href="https://spectrum.ieee.org/" target="_blank">IEEE Spectrum</a></li>
+                                    <li><a href="https://ieeextreme.org/" target="_blank">IEEE Xtreme</a></li>
+                                    <li><a href="https://ieeekerala.org/" target="_blank">IEEE Kerala Section</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <ul class="uk-list">
+                        <li class="uk-margin-large-left uk-text-default"><a href="/execom" class="uk-link-active uk-text-decoration-none">EXECOM</a></li>
+                        <li class="uk-margin-large-left uk-text-default"><a href="/blog" class="uk-link-active uk-text-decoration-none">BLOG</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="uk-grid-small uk-margin-medium-top uk-margin-small-bottom" uk-grid>
+            <div class="uk-width-1-3@s uk-text-center">
+                <div class="anime" id="question"></div>
+                <h3>What is IEEE?</h3>
+                <h4>IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.</h4>
+            </div>
+            <div class="uk-width-1-3@s uk-text-center">
+                <div class="anime" id="mission"></div>
+                <h3>Mission</h3>
+                <h4>IEEE's core purpose is to foster technological innovation and excellence for the benefit of humanity.</h4>
+            </div>
+            <div class="uk-width-1-3@s uk-text-center">
+                <div class="anime" id="vision"></div>
+                <h3>Vision</h3>
+                <h4>IEEE will be essential to the global technical community and to technical professionals everywhere, and be universally recognized for the contributions of technology and of technical professionals in improving global conditions.</h4>
+            </div>
+        </div>
+
+        <h3 class="uk-text-center">IEEE STUDENT BRANCH CE POONJAR</h3>
+        <div class="uk-grid-small uk-margin-small-top uk-margin-small-bottom" uk-grid>
+            <div class="uk-width-1-2@s">
+                <div class="uk-position-relative uk-visible-toggle uk-light uk-margin-small-right" uk-slideshow="autoplay: true;animation: fade;pause-on-hover:false;autoplay-interval:4000" tabindex="-1">
+
+                    <ul class="uk-slideshow-items">
+                        {% for item in poster %}
+                            <li>
+                                <img src="{{item.image.url}}" alt="" width="100%">
+                            </li>
+                        {% endfor %}
+                    </ul>
+                
+                    <a class="uk-position-center-left uk-position-small" href="#" uk-slidenav-previous uk-slideshow-item="previous"></a>
+                    <a class="uk-position-center-right uk-position-small" href="#" uk-slidenav-next uk-slideshow-item="next"></a>
+                
+                </div>
+            </div>
+            <div class="uk-width-1-2@s">
+                <div class="uk-position-relative uk-visible-toggle uk-light uk-margin-small-right"  uk-slideshow="autoplay: true;animation:  scale;pause-on-hover:false;autoplay-interval:4000" tabindex="-1">
+
+                    <ul class="uk-slideshow-items">
+                        {% for item in photo %}
+                            <li>
+                                <img src="{{item.image.url}}" alt="" width="100%">
+                            </li>
+                        {% endfor %}
+                    </ul>
+                
+                    <a class="uk-position-center-left uk-position-small" href="#" uk-slidenav-previous uk-slideshow-item="previous"></a>
+                    <a class="uk-position-center-right uk-position-small" href="#" uk-slidenav-next uk-slideshow-item="next"></a>
+                
+                </div>
+            </div>
+        </div>
+
+        <div class="uk-child-width-expand@s uk-grid-collapse uk-margin-small-right" uk-grid>
+            <div class="uk-grid-item-match">
+                <div class="uk-card uk-card-default uk-card-body">
+                    <h3>COLLEGE OF ENGINEERNING POONJAR</h3>
+                    <p>
+                        College of Engineering Poonjar,CEP is an engineering institute in Kerala, India, established by the Government of Kerala under the aegis of the Institute of Human Resources Development (IHRD) in 2000. Till the completion of 2014 admissions, the college was affiliated to Cochin University of Science and Technology and currently, since 2015, it is affiliated to the APJ Abdul Kalam Technological University and the courses are recognised by the All India Council for Technical Education.
+                    </p>
+                    <a href="http://www.cep.ac.in/" target="_blank"><button class="uk-button uk-button-primary uk-align-right">Know More</button></a>
+                </div>
+             </div>
+            <div class="uk-card uk-card-default uk-card-body">
+                <h3>ABOUT IEEE CEP SB</h3>
+                <p class="uk-margin-small-right">
+                    IEEE Student Branch College of Engineering  Poonjar (STB05341) , sustaining all the strategies proposed by the IEEE society from the beginning of 2014 .This branch falls in the KOCHI HUB of IEEE LINK(Local Integrated Network of Kerala IEEE Students).The tremendous participation for this branch at this present condition gives a fascinating future for the growth of IEEE society with workshops, adamant and creative ideas and so on. 
+                    The student branch conducts regular activities like seminars, Paper presentations, Technical talks and Awareness Programs.
+                </p>
+                <a href="https://www.ieee.org/membership/join/index.html?WT.mc_id=hc_join" target="_blank"><button class="uk-button uk-button-primary uk-align-right uk-margin-medium-right">JOIN IEEE</button></a>
+            </div>
+        </div>
+        <div class="con-socities">
+            <h3 class="uk-text-center h-society">IEEE SB CEP Communities</h3>
+            <div class="uk-margin-medium-top socities">
+                <div uk-grid class="uk-grid-collapse uk-card card uk-card-default uk-card-body">
+                    <div class="uk-width-1-2@s">
+                        <img src="{% static 'images/comsoc.png' %}" alt="" srcset="" class="uk-align-center uk-margin-large-right uk-align-right@s  img-card">
+                    </div>
+                    <div class="uk-width-1-2@s">
+                        <p>IEEE ComSoc Chapter is the first society formed in College of Engineering Poonjar. It is established on 2022.The IEEE Communications Society promotes technological innovation and fosters creation and sharing of information among  the global technical community.</p>
+                        <a href="https://www.comsoc.org/" target="_blank"><button class="uk-button uk-button-primary uk-align-right uk-margin-medium-right uk-margin-medium-top">Read More</button></a>
+                    </div>
+                </div>
+
+                <div uk-grid class="uk-grid-collapse uk-card card uk-card-default uk-card-body uk-margin-large-top">
+                    <div class="uk-width-1-2@s">
+                        <img src="{% static 'images/cs.jpg' %}" alt="" srcset="" class="uk-align-center uk-margin-large-right uk-align-right@s  img-card">
+                    </div>
+                    <div class="uk-width-1-2@s">
+                        <p>Our student branch established an active IEEE Computer Society chapter in 2023. This chapter serves as a platform for students passionate about computer science and technology, offering various activities and resources. Through workshops, seminars, and networking events, the CS chapter provides opportunities for students to expand their knowledge and skills in the field. It also promotes collaboration and innovation among members, fostering a supportive community for all those interested in computing.</p>
+                        <a href="https://www.computer.org/" target="_blank"><button class="uk-button uk-button-primary uk-align-right uk-margin-medium-right uk-margin-medium-top">Read More</button></a>
+                    </div>
+                </div>
+
+                <div uk-grid class="uk-grid-collapse uk-card card uk-card-default uk-card-body uk-margin-large-top">
+                    <div class="uk-width-1-2@s">
+                        <img src="{% static 'images/sps.png' %}" alt="" srcset="" class="uk-align-center uk-margin-large-right uk-align-right@s  img-card">
+                    </div>
+                    <div class="uk-width-1-2@s">
+                        <p>In 2024, our student branch launched an active IEEE Signal Processing Society (SPS) chapter to support students interested in signal processing and its applications. This chapter serves as a hub for learning and professional growth, offering a range of activities such as workshops, seminars, and networking events. By fostering collaboration and innovation, the SPS chapter helps members enhance their skills, exchange ideas, and engage with the broader signal processing community.</p>
+                        <a href="https://signalprocessingsociety.org/" target="_blank"><button class="uk-button uk-button-primary uk-align-right uk-margin-medium-right uk-margin-medium-top">Read More</button></a>
+                    </div>
+                </div>
+
+                <div uk-grid class="uk-grid-collapse uk-card card uk-card-default uk-card-body uk-margin-large-top">
+                    <div class="uk-width-1-2@s">
+                        <img src="{% static 'images/wie.png' %}" alt="" srcset="" class="uk-align-center uk-margin-large-right uk-align-right@s  img-card">
+                    </div>
+                    <div class="uk-width-1-2@s">
+                        <p>IEEE Women in Engineering (WIE) is a global network of IEEE members and volunteers dedicated to promoting women engineers and scientists, and inspiring girls around the world to follow their academic interests in a career in engineering and science. The WIE affinity group in our SB have been active from 2020 and plays a major role in promoting and equipping women in our SB to showcase themselves in the field of Engineering and Technology.</p>
+                        <a href="https://wie.ieee.org/" target="_blank"><button class="uk-button uk-button-primary uk-align-right uk-margin-medium-right uk-margin-medium-top">Read More</button></a>
+                    </div>
+                </div>
+
+                <div uk-grid class="uk-grid-collapse uk-card card uk-card-default uk-card-body uk-margin-large-top">
+                    <div class="uk-width-1-2@s">
+                        <img src="{% static 'images/sight.png' %}" alt="" srcset="" class="uk-align-center uk-margin-large-right uk-align-right@s  img-card">
+                    </div>
+                    <div class="uk-width-1-2@s">
+                        <p>IEEE SIGHT is a global network of groups consisting of IEEE members and volunteers who identify and address local problems by applying their technical skills and partnering with their local communities. A SIGHT group is newly formed this year in our Student Branch for initiating it's activities in our campus and the surroundings.</p>
+                        <a href="https://sight.ieee.org/" target="_blank"><button class="uk-button uk-button-primary uk-align-right uk-margin-medium-right uk-margin-medium-top">Read More</button></a>
+                    </div>
+                </div>
+            <div>
+        </div>
+
+
+        <footer class="uk-grid-collapse uk-margin-medium-top" uk-grid>
+            <div class="uk-width-1-2@s" id="foot1">
+                <img src="{% static 'images/logo_white.png' %}" width="300px" class="uk-margin-medium-left uk-margin-large-top" id="logo-bottom">
+                <h3 class="uk-margin-large-left">Want to be an IEEE member?<br>Get started <a href="https://www.ieee.org/membership/join/index.html?WT.mc_id=hc_join" target="_blank" id="joinlink">here</a></h3>
+                <h4 class="uk-margin-large-left">Contact Us</h4>
+                <h5 class="uk-margin-large-left" id="adress">IEEE Student Branch,<br>College of Engineering Poonjar,<br>Poonjar Thekkekara (P.O),<br>Kottayam (Dt.),<br>Kerala,<br>PIN: 686582</h5>                    
+            </div>
+            <div class="uk-width-1-2@s" id="foot2">
+                <h3 class="uk-text-center uk-margin-large-top h-follow">Follow Us</h3>
+                <div class="uk-flex uk-flex-center">
+                    <a href="https://www.instagram.com/ieeesbcep/" class="uk-margin-medium-right" target="_blank"><img src="{% static 'images/instagram.svg' %}" alt="" id="follow"></a>
+                    <a href="#" class="uk-margin-medium-right"><img src="{% static 'images/facebook.svg' %}" alt="" id="follow"></a>
+                    <a href="https://www.linkedin.com/company/ieee-sb-ce-poonjar/" class="uk-margin-medium-right" target="_blank"><img src="{% static 'images/linkedin.svg' %}" alt="" id="follow"></a>
+                    <a href="#"><img src="{% static 'images/youtube.svg' %}" alt="" id="follow"></a>
+                </div>
+                <hr class="uk-margin-large-top">
+                <h3 class="uk-text-center uk-margin-small-top h-follow">IEEE Important Links</h3>
+                <div class="uk-flex uk-flex-around">
+                    <ul class="uk-list uk-margin-small-right uk-margin-medium-left f-links f-links-ma">
+                        <li><a href="https://www.ieee.org/" target="_blank" id="imp-links"> IEEE</a></li>
+                        <li><a href="https://www.ieeer10.org/" target="_blank" id="imp-links">IEEE Region 10</a></li>
+                        <li><a href="https://ieeekerala.org/" target="_blank" id="imp-links">IEEE Kerala Section</a></li>
+                        
+                    </ul>
+
+                    <ul class="uk-list uk-margin-small-top k-list uk-margin-small-left uk-margin-small-right f-links">
+                        <li><a href="https://ieeexplore.ieee.org/" target="_blank" id="imp-links">IEEE Xplore Digital Library</a></li>
+                        <li><a href="https://ieee-collabratec.ieee.org/" target="_blank" id="imp-links">IEEE Collabratec</a></li>
+                        <li><a href="https://spectrum.ieee.org/" target="_blank" id="imp-links">IEEE Spectrum Online</a></li>
+                    </ul>
+                    
+                        
+                </div>
+            </div>
+	  <div class="dev uk-text-center">
+                <h5>
+                    Designed & Developed by <a href="https://www.linkedin.com/in/amal-c-thomas-9aa505272/" target="_blank">AMAL C THOMAS</a><br>
+                    Copyright &#169 2025 IEEE SB CEP all right reserved.
+                </h5>
+            </div>
+        </footer>
+        <script src="{% static 'js/myscript.js' %}"></script>
+    </body>
+</html>

@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+<div class="blog">
+    <div class="blog-head">
+        <h1 class="blog-title">ByTES</h1>
+        <h2 class="blog-sub-title">Student Branch Blog</h2>
+        <hr class="blog-line">
+    </div>
+    {% for item in blog %}
+        <div class="blog-heading uk-align-center">
+            <div class="uk-grid-collapse" uk-grid>
+                <div class="uk-width-1-3@s">
+                    <a href="/blog/{{item.id}}"><h2 class="blog-h">{{item.heading}}</h2></a>
+                    <h4 class="blog-au">By<br>{{item.author_name}}<br>{{item.author_desig}}</h4>
+                </div>
+                <div  class="uk-width-2-3@s">
+                    <a href="/blog/{{item.id}}"><img src="{{item.image.url}}" alt="" width="100%" id="blog-image"></a>
+                </div>
+            </div>
+        </div>
+        <hr class="blog-line">
+    {% endfor %}
+</div>
+<hr class="blog-bline">
+{% endblock %}

@@ -1,0 +1,16 @@
+services:
+  ieee-site:
+    build:
+      context: .
+    container_name: ieee-site-staging
+    ports:
+      - "18001:8000"
+    environment:
+      DJANGO_ALLOWED_HOSTS: localhost,127.0.0.1,ieee-site-staging
+      DB_NAME: /app/db/db.sqlite3
+      DJANGO_MEDIA_ROOT: /app/media
+      DJANGO_STATIC_ROOT: /app/static
+    volumes:
+      - /home/webadmin/staging/ieee/db/db.sqlite3:/app/db/db.sqlite3
+      - /home/webadmin/ieee/ieee_cep/media:/app/media:ro
+      - /home/webadmin/staging/ieee/static:/app/static

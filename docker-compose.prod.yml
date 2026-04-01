@@ -1,0 +1,24 @@
+services:
+  ieee-site:
+    image: ghcr.io/webmastercep/ieeesite:latest
+    restart: always
+    environment:
+      DJANGO_ALLOWED_HOSTS: ieee.cep.ac.in,www.ieee.cep.ac.in
+      DJANGO_SERVE_MEDIA: "true"
+      DB_NAME: /app/db/db.sqlite3
+      DJANGO_MEDIA_ROOT: /app/media
+      DJANGO_STATIC_ROOT: /app/static
+    volumes:
+      - ./data/db.sqlite3:/app/db/db.sqlite3
+      - ./data/media:/app/media
+    labels:
+      - com.centurylinklabs.watchtower.enable=true
+      - traefik.enable=true
+      - traefik.docker.network=web
+      - traefik.http.routers.ieee.rule=Host(`ieee.cep.ac.in`) || Host(`www.ieee.cep.ac.in`)
+      - traefik.http.routers.ieee.entrypoints=websecure
+      - traefik.http.routers.ieee.tls.certresolver=letsencrypt
+      - traefik.http.services.ieee.loadbalancer.server.port=8000
+networks:
+  web:
+    external: true
