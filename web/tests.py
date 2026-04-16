@@ -1,8 +1,10 @@
-
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from django.core.files.uploadedfile import SimpleUploadedFile
 from django.test import TestCase, override_settings
+
+from .models import Blog, Event, Photo, Poster
 
 
 class SiteSmokeTests(TestCase):
@@ -27,3 +29,36 @@ class MediaServingTests(TestCase):
             self.assertEqual(response.status_code, 200)
             body = b''.join(response.streaming_content)
             self.assertEqual(body, b'public-media-ok')
+
+
+class TemplateContextRegressionTests(TestCase):
+    def _image_file(self, name):
+        return SimpleUploadedFile(name, b'filecontent', content_type='image/jpeg')
+
+    def test_events_page_renders_event_from_context(self):
+        Event.objects.create(
+            name='Launch Event',
+            image=self._image_file('event.jpg'),
+            short_des='Hello',
+            long_desc='Details',
+        )
+        response = self.client.get('/events')
+        self.assertContains(response, 'Launch Event')
+
+    def test_blog_page_renders_blog_from_context(self):
+        Blog.objects.create(
+            heading='Branch Blog',
+            content='Content',
+            author_name='Author',
+            author_desig='Chair',
+            image=self._image_file('blog.jpg'),
+        )
+        response = self.client.get('/blog')
+        self.assertContains(response, 'Branch Blog')
+
+    def test_home_page_renders_dynamic_media_sections(self):
+        Poster.objects.create(image=self._image_file('poster.jpg'))
+        Photo.objects.create(image=self._image_file('photo.jpg'))
+        response = self.client.get('/')
+        self.assertContains(response, 'poster.jpg')
+        self.assertContains(response, 'photo.jpg')
