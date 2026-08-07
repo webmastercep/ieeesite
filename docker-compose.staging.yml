@@ -9,8 +9,8 @@ services:
       DJANGO_ALLOWED_HOSTS: localhost,127.0.0.1,ieee-site-staging
       DB_NAME: /app/db/db.sqlite3
       DJANGO_MEDIA_ROOT: /app/media
-      DJANGO_STATIC_ROOT: /app/static
+      DJANGO_STATIC_ROOT: /app/staticfiles
     volumes:
       - /home/webadmin/staging/ieee/db/db.sqlite3:/app/db/db.sqlite3
       - /home/webadmin/ieee/ieee_cep/media:/app/media:ro
-      - /home/webadmin/staging/ieee/static:/app/static
+      - /home/webadmin/staging/ieee/static:/app/staticfiles

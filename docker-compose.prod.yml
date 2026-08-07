@@ -7,7 +7,7 @@ services:
       DJANGO_SERVE_MEDIA: "true"
       DB_NAME: /app/db/db.sqlite3
       DJANGO_MEDIA_ROOT: /app/media
-      DJANGO_STATIC_ROOT: /app/static
+      DJANGO_STATIC_ROOT: /app/staticfiles
     volumes:
       - ./data/db.sqlite3:/app/db/db.sqlite3
       - ./data/media:/app/media

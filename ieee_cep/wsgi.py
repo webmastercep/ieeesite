@@ -14,3 +14,9 @@ from django.core.wsgi import get_wsgi_application
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "ieee_cep.settings")
 
 application = get_wsgi_application()
+
+# On Vercel, ensure the ephemeral SQLite schema exists for each cold start.
+if os.environ.get("VERCEL") == "1":
+    from django.core.management import call_command
+
+    call_command("migrate", interactive=False, run_syncdb=True, verbosity=0)

@@ -57,8 +57,8 @@ class TemplateContextRegressionTests(TestCase):
         self.assertContains(response, 'Branch Blog')
 
     def test_home_page_renders_dynamic_media_sections(self):
-        Poster.objects.create(image=self._image_file('poster.jpg'))
-        Photo.objects.create(image=self._image_file('photo.jpg'))
+        poster = Poster.objects.create(image=self._image_file('poster.jpg'))
+        photo = Photo.objects.create(image=self._image_file('photo.jpg'))
         response = self.client.get('/')
-        self.assertContains(response, 'poster.jpg')
-        self.assertContains(response, 'photo.jpg')
+        self.assertContains(response, poster.image.url)
+        self.assertContains(response, photo.image.url)
