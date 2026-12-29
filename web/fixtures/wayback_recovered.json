@@ -1,0 +1,1287 @@
+[
+{
+  "model": "web.photo",
+  "pk": 17,
+  "fields": {
+    "image": "photos/6.jpg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 18,
+  "fields": {
+    "image": "photos/5.jpg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 19,
+  "fields": {
+    "image": "photos/4.jpg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 20,
+  "fields": {
+    "image": "photos/3.jpg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 21,
+  "fields": {
+    "image": "photos/2.jpg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 22,
+  "fields": {
+    "image": "photos/1.JPG"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 23,
+  "fields": {
+    "image": "photos/AGM_all.jpg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 24,
+  "fields": {
+    "image": "photos/vristi_XF54CtG.jpg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 25,
+  "fields": {
+    "image": "photos/casa_visita.jpg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 26,
+  "fields": {
+    "image": "photos/buildathon_main_1.png"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 27,
+  "fields": {
+    "image": "photos/webwave.jpeg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 28,
+  "fields": {
+    "image": "photos/webwave_1.jpeg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 29,
+  "fields": {
+    "image": "photos/signalaward.jpeg"
+  }
+},
+{
+  "model": "web.photo",
+  "pk": 30,
+  "fields": {
+    "image": "photos/signal3main.jpeg"
+  }
+},
+{
+  "model": "web.poster",
+  "pk": 5,
+  "fields": {
+    "image": "photos/azure.jpeg"
+  }
+},
+{
+  "model": "web.poster",
+  "pk": 6,
+  "fields": {
+    "image": "photos/ab2.jpeg"
+  }
+},
+{
+  "model": "web.poster",
+  "pk": 7,
+  "fields": {
+    "image": "photos/techzette.jpeg"
+  }
+},
+{
+  "model": "web.poster",
+  "pk": 8,
+  "fields": {
+    "image": "photos/tec_toc2.jpeg"
+  }
+},
+{
+  "model": "web.poster",
+  "pk": 9,
+  "fields": {
+    "image": "photos/lustig2_q4Ya3Bp.jpg"
+  }
+},
+{
+  "model": "web.poster",
+  "pk": 10,
+  "fields": {
+    "image": "photos/background_53876-32170.jpg"
+  }
+},
+{
+  "model": "web.poster",
+  "pk": 11,
+  "fields": {
+    "image": "photos/signalmain.jpg"
+  }
+},
+{
+  "model": "web.poster",
+  "pk": 12,
+  "fields": {
+    "image": "photos/wiescholarship2k25.jpg"
+  }
+},
+{
+  "model": "web.event",
+  "pk": 1,
+  "fields": {
+    "name": "AGM 2023",
+    "image": "photos/agm_2023.jpg",
+    "short_des": "IEEE SB CE Poonjar organised the Annual General Body Meeting 2023 to appoint the newly elected members.",
+    "long_desc": "IEEE SB CE Poonjar organised the Annual General Body Meeting 2023 to appoint the newly elected members.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 2,
+  "fields": {
+    "name": "EVOLUER",
+    "image": "",
+    "short_des": "\"Evoluer\" is an insightful talk session aimed at helping individuals enhance their LinkedIn profiles. Attendees can expect to learn about the best practices for crafting an impressive profile that highlights their skills, accomplishments, and career goals.",
+    "long_desc": "\"Evoluer\" is an insightful talk session aimed at helping individuals enhance their LinkedIn profiles. Attendees can expect to learn about the best practices for crafting an impressive profile that highlights their skills, accomplishments, and career goals.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 3,
+  "fields": {
+    "name": "VRISTI",
+    "image": "photos/vristi_2023.jpg",
+    "short_des": "IEEE SB CE Poonjar is hosting a surprise event in honor of International Women's Day. The event is a celebration of the achievements and contributions of women in the field of technology. Attendees can expect an exciting and inspiring event filled with engaging activities and insightful talks",
+    "long_desc": "IEEE SB CE Poonjar is hosting a surprise event in honor of International Women's Day. The event is a celebration of the achievements and contributions of women in the field of technology. Attendees can expect an exciting and inspiring event filled with engaging activities and insightful talks",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 4,
+  "fields": {
+    "name": "AB INITIO",
+    "image": "photos/ab_initio_1_2023.jpg",
+    "short_des": "IEEE SB CE Poonjar is conducting an exciting quiz program on the topic of Engineering Discipline in Sustainable Design. The quiz program is a great opportunity for participants to test their knowledge and understanding of sustainable design principles within the field of engineering.",
+    "long_desc": "IEEE SB CE Poonjar is conducting an exciting quiz program on the topic of Engineering Discipline in Sustainable Design. The quiz program is a great opportunity for participants to test their knowledge and understanding of sustainable design principles within the field of engineering.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 5,
+  "fields": {
+    "name": "Tec Toc",
+    "image": "photos/tec_toc_azure_2023.jpg",
+    "short_des": "\"TecToc\" is an interesting webinar based on Microsoft Azure. The target is to give a good overview about Microsoft Azure and public cloud platforms. No matter where you are, all you need is the interest to get access to this brimming knowledge.",
+    "long_desc": "\"TecToc\" is an interesting webinar based on Microsoft Azure. The target is to give a good overview about Microsoft Azure and public cloud platforms. No matter where you are, all you need is the interest to get access to this brimming knowledge.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 6,
+  "fields": {
+    "name": "HER VOICE",
+    "image": "photos/her_voice_2023.jpg",
+    "short_des": "From simple phone calls to the era of 5G and internet of things, the communications industry has come a long way. Want to know how cloud computing is enabling this transformation?",
+    "long_desc": "From simple phone calls to the era of 5G and internet of things, the communications industry has come a long way. Want to know how cloud computing is enabling this transformation?",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 7,
+  "fields": {
+    "name": "AZURE",
+    "image": "photos/azure.jpeg",
+    "short_des": "AZURE is an online logo making competition for IEEE SB CE Poonjar as a part of new logo release. The target of this competition is  to enhance the skills and creativity of the participants. Attendees can expect to learn about the best practices for crafting  creative logo.",
+    "long_desc": "AZURE is an online logo making competition for IEEE SB CE Poonjar as a part of new logo release. The target of this competition is  to enhance the skills and creativity of the participants. Attendees can expect to learn about the best practices for crafting  creative logo.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 8,
+  "fields": {
+    "name": "AB INITIO-2",
+    "image": "photos/ab-initio-2.png",
+    "short_des": "IEEE SB CEE Poonjar is conducting an enthralling quiz program on the topic HISTORY AND OVERVIEW OF IEEE. The quiz program is a great opportunity for participants to test their knowledge and understanding about the HISTORY OF IEEE.",
+    "long_desc": "IEEE SB CEE Poonjar is conducting an enthralling quiz program on the topic HISTORY AND OVERVIEW OF IEEE. The quiz program is a great opportunity for participants to test their knowledge and understanding about the HISTORY OF IEEE.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 9,
+  "fields": {
+    "name": "TECHZETTE",
+    "image": "photos/techzette.jpeg",
+    "short_des": "TECHZETTE is an online blogging competition conducted by IEEE SB CEP. It aims in providing the students a platform to showcase their talents in writing the best and creative blogs on the topic provided to them. Students can make use of this opportunity and can improve their writing skills.",
+    "long_desc": "TECHZETTE is an online blogging competition conducted by IEEE SB CEP. It aims in providing the students a platform to showcase their talents in writing the best and creative blogs on the topic provided to them. Students can make use of this opportunity and can improve their writing skills.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 10,
+  "fields": {
+    "name": "TEC TOC  -2",
+    "image": "photos/tec_toc2.jpeg",
+    "short_des": "The April edition of Tec-Toc is an interesting webinar based on Word Press. The target is to give a good overview about Word Press . No matter where you are, all you need is the interest to get access to this brimming knowledge.",
+    "long_desc": "The April edition of Tec-Toc is an interesting webinar based on Word Press. The target is to give a good overview about Word Press . No matter where you are, all you need is the interest to get access to this brimming knowledge.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 11,
+  "fields": {
+    "name": "LUSTIG",
+    "image": "photos/lustig2_q4Ya3Bp.jpg",
+    "short_des": "With Trolls gaining popularity among social media users, students  too are about to prove their merits in art of trolling.\n   IEEE SB CE Poonjar in association with IEEE ComSoc SBC CE Poonjar and WiE AG CE Poonjar is conducting a troll making competition 'Lustig' , regards to World Laughter Day celebration.",
+    "long_desc": "With Trolls gaining popularity among social media users, students  too are about to prove their merits in art of trolling.\n   IEEE SB CE Poonjar in association with IEEE ComSoc SBC CE Poonjar and WiE AG CE Poonjar is conducting a troll making competition 'Lustig' , regards to World Laughter Day celebration.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 12,
+  "fields": {
+    "name": "AB INITIO -3",
+    "image": "",
+    "short_des": "Quizzes provide a structured way to assess and evaluate knowledge, understanding, and skills.. IEEE SB CE Poonjar in association with IEEE ComSoc SBC CE Poonjar and WiE AG CE Poonjar is conducting a quiz competition 'on AI' , as part of AB INITIO",
+    "long_desc": "Quizzes provide a structured way to assess and evaluate knowledge, understanding, and skills.. IEEE SB CE Poonjar in association with IEEE ComSoc SBC CE Poonjar and WiE AG CE Poonjar is conducting a quiz competition 'on AI' , as part of AB INITIO",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 13,
+  "fields": {
+    "name": "TEC TOC -4",
+    "image": "photos/tec_toc_4_2023.jpg",
+    "short_des": "May edition of our experts talk series discusses the topic of 'Regulatory Mechanisms for Negative Emissions'. Reduction of negative emissions is the need of the hour. Join us to learn more about this interesting topic.",
+    "long_desc": "May edition of our experts talk series discusses the topic of 'Regulatory Mechanisms for Negative Emissions'. Reduction of negative emissions is the need of the hour. Join us to learn more about this interesting topic.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 14,
+  "fields": {
+    "name": "CLIK'E PIC",
+    "image": "",
+    "short_des": "Calling all shutterbugs and visual storytellers! Welcome to the \"CLIK'E PIC  Photography Contest,\"  presented by IEEE SB CEP where your lens becomes a window to the world of emotions, experiences, and stunning scenes.",
+    "long_desc": "Calling all shutterbugs and visual storytellers! Welcome to the \"CLIK'E PIC  Photography Contest,\"  presented by IEEE SB CEP where your lens becomes a window to the world of emotions, experiences, and stunning scenes.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 15,
+  "fields": {
+    "name": "Quiz Whizzers",
+    "image": "",
+    "short_des": "Hello peeps,\n    ⚡ Quizzes can be used as a brief assessment in education and similar fields to measure growth in knowledge, abilities, or skills💥\n     Are you ready to be a great competitor? \nThen you have a great opportunity here... 🎉",
+    "long_desc": "Hello peeps,\n    ⚡ Quizzes can be used as a brief assessment in education and similar fields to measure growth in knowledge, abilities, or skills💥\n     Are you ready to be a great competitor? \nThen you have a great opportunity here... 🎉",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 16,
+  "fields": {
+    "name": "ARTVERSE",
+    "image": "",
+    "short_des": "ARTVERSE is an online digital poster making competition held by WIE AG CE Poonjar. The target of this competition is  to enhance the skills and creativity of the students. Attendees can make use of this opportunity to showcase their talents.",
+    "long_desc": "ARTVERSE is an online digital poster making competition held by WIE AG CE Poonjar. The target of this competition is  to enhance the skills and creativity of the students. Attendees can make use of this opportunity to showcase their talents.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 17,
+  "fields": {
+    "name": "TEC TOC",
+    "image": "",
+    "short_des": "Explore the boundless potential of IEEE SIGHT—a global network dedicated to merging technology with social impact. Discover how this initiative empowers communities, offering insights into leveraging technology for positive change. Join us to unravel the opportunities it presents for creating a more sustainable and equitable world. *Overview of SIGHT and its Opportunities* by Nithin Francis, Student Representative IEEE SIGHT Kerala Section. Dive into IEEE SIGHT—a global force empowering marginalized communities through innovative technology solutions.",
+    "long_desc": "Explore the boundless potential of IEEE SIGHT—a global network dedicated to merging technology with social impact. Discover how this initiative empowers communities, offering insights into leveraging technology for positive change. Join us to unravel the opportunities it presents for creating a more sustainable and equitable world. *Overview of SIGHT and its Opportunities* by Nithin Francis, Student Representative IEEE SIGHT Kerala Section. Dive into IEEE SIGHT—a global force empowering marginalized communities through innovative technology solutions.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 18,
+  "fields": {
+    "name": "AGM 2024",
+    "image": "photos/agm_2024.jpg",
+    "short_des": "IEEE SB CE Poonjar organised the Annual General Body Meeting 2024 to appoint the newly elected members.",
+    "long_desc": "IEEE SB CE Poonjar organised the Annual General Body Meeting 2024 to appoint the newly elected members.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 19,
+  "fields": {
+    "name": "Django Training Workshop",
+    "image": "",
+    "short_des": "\" WebWeave\": Django Training Workshop! \n🎉 Hosted by the\" Foss club CEP in collaborating with IEEE SB CE POONJAR\", this is your exclusive chance to get your hands dirty with some serious coding while having a blast.",
+    "long_desc": "\" WebWeave\": Django Training Workshop! \n🎉 Hosted by the\" Foss club CEP in collaborating with IEEE SB CE POONJAR\", this is your exclusive chance to get your hands dirty with some serious coding while having a blast.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 20,
+  "fields": {
+    "name": "WIE SCHOLARSHIP",
+    "image": "photos/wiescholarship2k25.jpg",
+    "short_des": "Thrilled to extend my warmest congratulations to the outstanding students who clinched the IEEE WiE 2024 Scholarship!",
+    "long_desc": "Thrilled to extend my warmest congratulations to the outstanding students who clinched the IEEE WiE 2024 Scholarship!",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 21,
+  "fields": {
+    "name": "Abintio 3.0 :Tech in Gaming",
+    "image": "",
+    "short_des": "Tech in Gaming: Pixels to Powerhouses! Trivia battle to be the Gaming Tech Champion!",
+    "long_desc": "Tech in Gaming: Pixels to Powerhouses! Trivia battle to be the Gaming Tech Champion!",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 22,
+  "fields": {
+    "name": "Abintio 3.0 Quiz Competition",
+    "image": "",
+    "short_des": "Abintio 3.0, an exploration of *\"Technology in Everyday Life\"* hosted by IEEE CE POONJAR. Discover how innovations like smart homes and wearable devices are reshaping daily routines",
+    "long_desc": "Abintio 3.0, an exploration of *\"Technology in Everyday Life\"* hosted by IEEE CE POONJAR. Discover how innovations like smart homes and wearable devices are reshaping daily routines",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 23,
+  "fields": {
+    "name": "8 hour Hackathon Competition BUILDATHON",
+    "image": "",
+    "short_des": "8 hour Hackathon Competition BUILDATHON, - INFORMATYKA 4.0, organized by IEEE CS KERALA CHAPTER",
+    "long_desc": "8 hour Hackathon Competition BUILDATHON, - INFORMATYKA 4.0, organized by IEEE CS KERALA CHAPTER",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 24,
+  "fields": {
+    "name": "Halloween Poster Design Competition",
+    "image": "",
+    "short_des": "*Halloween Poster Design Competition* hosted by IEEE SB CE POONJAR and your spooky creativity into a masterpiece that celebrates the essence of Halloween!",
+    "long_desc": "*Halloween Poster Design Competition* hosted by IEEE SB CE POONJAR and your spooky creativity into a masterpiece that celebrates the essence of Halloween!",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 25,
+  "fields": {
+    "name": "Sastra Vismaya",
+    "image": "",
+    "short_des": "SBCE Poonjar  in association with the IEEE WiE Kerala section proudly presents \"Sastra Vismaya  Gen AI\"",
+    "long_desc": "SBCE Poonjar  in association with the IEEE WiE Kerala section proudly presents \"Sastra Vismaya  Gen AI\"",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 26,
+  "fields": {
+    "name": "Signal 3.0-  IEEE SPS Kerala Chapter",
+    "image": "photos/signalmain.jpg",
+    "short_des": "Get ready to experience the energy, excitement and innovation like never before! ✨ The official trailer for SIGNAL 3.0, the flagship event of IEEE SPS Kerala Chapter in collaboration with College of Engineering, Poonjar, is finally here!!!!!!!!!!!!!!",
+    "long_desc": "Get ready to experience the energy, excitement and innovation like never before! ✨ The official trailer for SIGNAL 3.0, the flagship event of IEEE SPS Kerala Chapter in collaboration with College of Engineering, Poonjar, is finally here!!!!!!!!!!!!!!",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 27,
+  "fields": {
+    "name": "IEEE SB CE Poonjar | Call for Executive Committee (ExeCom) Applications 2025",
+    "image": "",
+    "short_des": "Are you passionate about leadership, innovation, and making a difference? Here’s your chance to be part of the IEEE SB CE Poonjar Executive Committee (ExeCom) 2025!",
+    "long_desc": "Are you passionate about leadership, innovation, and making a difference? Here’s your chance to be part of the IEEE SB CE Poonjar Executive Committee (ExeCom) 2025!",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 28,
+  "fields": {
+    "name": "AGM ‘25",
+    "image": "photos/agm_2025.jpg",
+    "short_des": "IEEE SB College of Engineering Poonjar invites you to AGM ‘25!",
+    "long_desc": "IEEE SB College of Engineering Poonjar invites you to AGM ‘25!",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 29,
+  "fields": {
+    "name": "Breaking Stereotypes",
+    "image": "",
+    "short_des": "Breaking Stereotypes is a online photography competition conducted to celebrate this year's women's day. It's a day to celebrate the achievements of women, raise awareness about the challenges they face, and renew our commitment to creating a more just and equal world for all.",
+    "long_desc": "Breaking Stereotypes is a online photography competition conducted to celebrate this year's women's day. It's a day to celebrate the achievements of women, raise awareness about the challenges they face, and renew our commitment to creating a more just and equal world for all.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 30,
+  "fields": {
+    "name": "Introduction to Web Development",
+    "image": "",
+    "short_des": "As part of INFORMATYKA 5.0, the IEEE Computer Society Kerala Chapter, in collaboration with IEEE Young Professionals Kerala Section and IEEE SB College of Engineering Poonjar, proudly presents\n“Introduction to Web Development” – a beginner-friendly, hands-on online workshop designed to launch your web development journey.",
+    "long_desc": "As part of INFORMATYKA 5.0, the IEEE Computer Society Kerala Chapter, in collaboration with IEEE Young Professionals Kerala Section and IEEE SB College of Engineering Poonjar, proudly presents\n“Introduction to Web Development” – a beginner-friendly, hands-on online workshop designed to launch your web development journey.",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 31,
+  "fields": {
+    "name": "LEADMARK",
+    "image": "photos/leadmark_2025.jpg",
+    "short_des": "IEEE SB CE Poonjar presents LEADMARK\nA session on Personal Branding – learn how to stand out in today’s professional world!",
+    "long_desc": "IEEE SB CE Poonjar presents LEADMARK\nA session on Personal Branding – learn how to stand out in today’s professional world!",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 32,
+  "fields": {
+    "name": "Drug Design Powered by AI and Chemistry",
+    "image": "photos/AI_in_Drug.jpg",
+    "short_des": "IEEE SB CE Poonjar proudly presents an inspiring talk session: AI in Drug Discovery — where code meets chemistry, led by Mr. Thoufeeq Salam (Global PhD Fellow in Chemistry, NYU).",
+    "long_desc": "IEEE SB CE Poonjar proudly presents an inspiring and eye-opening talk session that bridges science, technology, and the future of healthcare:\n<br/>\n Drug Design Powered by AI and Chemistry<br/>\n\nJoin us for a fascinating session led by  Mr. Thoufeeq Salam",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 33,
+  "fields": {
+    "name": "CLOUDSCAPE",
+    "image": "",
+    "short_des": "IEEE SPS Society in association with IEEE SB CE Poonjar presents – CLOUDSCAPE\nA gateway to understanding the power of Cloud Computing – explore the fundamentals and how it’s shaping the tech world!",
+    "long_desc": "IEEE SPS Society in association with IEEE SB CE Poonjar presents – CLOUDSCAPE\nA gateway to understanding the power of Cloud Computing – explore the fundamentals and how it’s shaping the tech world!",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 34,
+  "fields": {
+    "name": "SYNERGY’25",
+    "image": "photos/synergy25_linkedin.jpg",
+    "short_des": "IEEE SB CE Poonjar, in collaboration with IEEE ComSoc Kerala Chapter, proudly presents SYNERGY’25 – a grand technical fest that brings together bright minds, innovative ideas, and inspiring sessions. 🚀",
+    "long_desc": "IEEE SB CE Poonjar, in collaboration with IEEE ComSoc Kerala Chapter, proudly presents SYNERGY’25 – a grand technical fest that brings together bright minds, innovative ideas, and inspiring sessions. 🚀",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 35,
+  "fields": {
+    "name": "InsightX – A Webinar on Data Analytics",
+    "image": "photos/insightx_2026.jpg",
+    "short_des": "IEEE SB College of Engineering Poonjar in association with Entri presents InsightX – a webinar on Data Analytics led by Greeshma S (Leader Mentor – DSML).",
+    "long_desc": "IEEE SB College of Engineering Poonjar in association with Entri presents <strong>InsightX – A Webinar on Data Analytics</strong>.<br><br>Explore the fundamentals of data analytics, current industry trends, and career opportunities.<br><br><strong>Speaker:</strong> Greeshma S (Leader Mentor – DSML)<br><strong>Date:</strong> 15 January 2026, 7:30 PM<br><strong>Mode:</strong> Online",
+    "is_registration_open": false,
+    "reg_link": "https://lnkd.in/g559PwkJ"
+  }
+},
+{
+  "model": "web.event",
+  "pk": 36,
+  "fields": {
+    "name": "Webinar on Cybersecurity and Digital Trust: The Ethics of Data Privacy",
+    "image": "photos/cybersecurity_webinar_2026.jpg",
+    "short_des": "Part of IEEE WIE Week 2026 by IEEE SB CEP in association with IEEE WIE AG CEP SB, covering modern cryptography, GDPR, India's DPDP Act, and ethical engineering leadership.",
+    "long_desc": "As part of <strong>IEEE WIE Week 2026</strong>, IEEE SB CEP in association with IEEE WIE AG CEP SB presents a webinar on <strong>Cybersecurity and Digital Trust: The Ethics of Data Privacy</strong>.<br><br>Topics include modern cryptography, GDPR, India's DPDP Act, and ethical engineering leadership.<br><br><strong>Speaker:</strong> Wesly Philip Jacob (Vice-Secretary, IEEE SPS CEP SB)<br><strong>Date:</strong> 7 July 2026, 8:00 PM IST<br><strong>Mode:</strong> Online<br><strong>Contact:</strong> Aswani +91 97783 30986",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 37,
+  "fields": {
+    "name": "ORIENTATION 2026 | IEEE SB CEP",
+    "image": "photos/orientation_2026.jpg",
+    "short_des": "IEEE SB CE Poonjar Orientation 2026 — CONNECT. LEARN. GROW. Held on 13th August 2026 at the Seminar Hall.",
+    "long_desc": "<strong>ORIENTATION 2026 | IEEE SB CEP</strong><br><br><em>\"The future belongs to those who believe in the beauty of their dreams.\" — Eleanor Roosevelt</em><br><br>CONNECT. LEARN. GROW.<br><br><strong>Date:</strong> 13th August 2026, 1:20 PM<br><strong>Venue:</strong> Seminar Hall, College of Engineering Poonjar",
+    "is_registration_open": false,
+    "reg_link": null
+  }
+},
+{
+  "model": "web.event",
+  "pk": 38,
+  "fields": {
+    "name": "INDEPENDENCE DAY QUIZ 2026",
+    "image": "photos/independence_day_quiz_2026.jpg",
+    "short_des": "Online inter-collegiate Independence Day Quiz 2026 hosted by IEEE SB CEP on 14 August 2026 via Mentimeter.",
+    "long_desc": "IEEE SB CEP presents <strong>INDEPENDENCE DAY QUIZ 2026</strong>, open to students from all colleges.<br><br><strong>Date:</strong> 14 August 2026, 7:30 PM<br><strong>Mode:</strong> Online (Mentimeter)<br><strong>Winners:</strong> 1st Aron Benny Philip (CE Chengannur), 2nd Akhil Krishnan M V (NSS Engg College Palakkad), 3rd Ananda Gopan (Marian Engg College).",
+    "is_registration_open": false,
+    "reg_link": "https://lnkd.in/g3_DgMqy"
+  }
+},
+{
+  "model": "web.event",
+  "pk": 39,
+  "fields": {
+    "name": "COMSOC TALK SESSION — How Do Phones Communicate?",
+    "image": "photos/comsoc_talk_phones_2026.jpg",
+    "short_des": "Organized by IEEE SB CE Poonjar in association with IEEE ComSoc, exploring mobile communication, wireless technologies, networking, and off-grid communication.",
+    "long_desc": "<strong>COMSOC TALK SESSION — How Do Phones Communicate? Can They Communicate Without Internet?</strong><br><br>Organized by IEEE SB College of Engineering Poonjar in association with IEEE Communications Society (ComSoc). Explores mobile communication, wireless technologies, networking concepts, and communication without the Internet.<br><br><strong>Speaker:</strong> Wesly Philip Jacob (Tech Team at IEEE &amp; FOSS | Vice-Secretary, IEEE SPS)<br><strong>Date:</strong> 12 September 2026, 8:00 PM IST<br><strong>Mode:</strong> Online",
+    "is_registration_open": false,
+    "reg_link": "https://lnkd.in/gCigZVWP"
+  }
+},
+{
+  "model": "web.event",
+  "pk": 40,
+  "fields": {
+    "name": "ENGINEER’S DAY POSTER DESIGN COMPETITION 2026",
+    "image": "photos/engineers_day_poster_2026.jpg",
+    "short_des": "Celebrate National Engineer’s Day with an online poster design competition on the theme 'Technology for a smarter future'.",
+    "long_desc": "IEEE SB CEP presents <strong>ENGINEER’S DAY POSTER DESIGN COMPETITION 2026</strong>.<br><br><strong>Theme:</strong> Technology for a smarter future<br><strong>Date:</strong> 15 September 2026<br><strong>Mode:</strong> Online (Open to students from all colleges)<br><strong>Prizes:</strong> 1st Cash Prize + Certificate; 2nd &amp; 3rd Certificates; E-Certificates for all participants.",
+    "is_registration_open": false,
+    "reg_link": "https://lnkd.in/gaBrpjGT"
+  }
+},
+{
+  "model": "web.event",
+  "pk": 41,
+  "fields": {
+    "name": "SOLVEX 2026 — One-Week Online Buildathon",
+    "image": "photos/solvex_2026.jpg",
+    "short_des": "Build • Innovate • Impact. One-Week Online Buildathon organized by IEEE SB CE Poonjar for teams of 2–4 members.",
+    "long_desc": "<strong>SOLVEX 2026 — Build • Innovate • Impact</strong><br><br>One-Week Online Buildathon organized by IEEE SB, College of Engineering Poonjar.<br><br><strong>Team Size:</strong> 2–4 Members<br><strong>Mode:</strong> Online (1 Week)<br><strong>Evaluation:</strong> 20 September 2026<br><strong>Deliverables:</strong> Working Project, GitHub Repo Link, Demo Video, Short Pitching Video<br><strong>Queries:</strong> Shafna 9744417226, Devika 8078100312",
+    "is_registration_open": false,
+    "reg_link": "https://shorturl.at/Bb3Tx"
+  }
+},
+{
+  "model": "web.event",
+  "pk": 42,
+  "fields": {
+    "name": "CASA VISITIA",
+    "image": "photos/casa_visitia_main_2026.jpg",
+    "short_des": "A Night above the ordinary at College of Engineering Poonjar — featuring The Developer’s Toolkit workshop, Fundamentals of AI/ML Models talk, Sector 7 Campfire & Culturals, Movie Night, and Treasure Hunt.",
+    "long_desc": "<em>\"Earth signal received. Your invitation has arrived.\"</em><br><br><strong>CASA VISITIA — A Night above the ordinary</strong><br><br><strong>Schedule:</strong> 25 Sept (5:30 PM) → 26 Sept 2026 (12:00 PM)<br><strong>Venue:</strong> College of Engineering Poonjar<br><br><strong>Sessions &amp; Highlights:</strong><br>• <strong>The Developer’s Toolkit (25 Sept):</strong> Workshop with Noel Dennis (Software Developer, POSGuru) &amp; Joel Amos Philip (AI Engineer, TCS)<br>• <strong>Sector 7 — Campfire &amp; Culturals (25 Sept Night):</strong> Music, performances, and stories around the campfire<br>• <strong>Movie Night &amp; Treasure Hunt</strong><br>• <strong>Fundamentals of AI/ML Models (26 Sept):</strong> Talk session by Donal Siby (AI Engineer Intern, Anukriti AI)",
+    "is_registration_open": false,
+    "reg_link": "https://lnkd.in/ed5Wm6sE"
+  }
+},
+{
+  "model": "web.blog",
+  "pk": 1,
+  "fields": {
+    "heading": "GADGETS AND DEVICES",
+    "content": "Gadgets and devices are an integral part of our daily lives, and the technology behind them continues to evolve at a rapid pace. From smartphones and tablets to smartwatches and fitness trackers, there are countless devices available to make our lives easier and more connected.<br><br>\n\nOne of the most popular gadgets of all time is the smartphone. With features like high-speed internet connectivity, powerful cameras, and mobile apps, smartphones have transformed the way we communicate, work, and entertain ourselves. Today's smartphones also offer advanced security features like facial recognition and fingerprint scanners, making them an essential tool for managing our personal and professional lives.<br><br>\n\nAnother popular gadget is the tablet, which offers a larger screen and more processing power than a smartphone. Tablets are great for reading, watching videos, and browsing the web, and they're also increasingly used for work-related tasks like note-taking and presentations.<br><br>\n\nSmartwatches and fitness trackers are another category of gadgets that have gained popularity in recent years. These wearable devices can track our daily activity levels, monitor our heart rate, and even help us track our sleep patterns. Smartwatches can also receive notifications from our smartphones and offer voice assistants like Siri or Alexa, making them a handy tool for multitasking.<br><br>\n\nFinally, gaming consoles like the PlayStation and Xbox continue to be popular among both casual and serious gamers. These devices offer high-quality graphics and immersive gameplay experiences, and they're increasingly connected to the internet, allowing gamers to play with others from around the world.<br><br>\n\n <strong>Conclusion :</strong>\n Overall, gadgets and devices continue to play a significant role in our lives, and as technology continues to advance, we can expect even more innovative and exciting devices to hit the market in the years to come.",
+    "author_name": "Sreya P Sivan",
+    "author_desig": "B.Tech CSE S2",
+    "image": "blog/gadgets.jpg"
+  }
+},
+{
+  "model": "web.blog",
+  "pk": 2,
+  "fields": {
+    "heading": "Data Science: The Basics and Its Importance in Business",
+    "content": "In today's digital age, businesses generate vast amounts of data from various sources. From customer interactions to website visits, this data provides valuable insights into consumer behavior, market trends, and business operations. However, collecting and analyzing this data is a daunting task, especially when dealing with large datasets. This is where data science comes in - a field that combines statistical analysis, machine learning, and programming to extract insights and knowledge from data. In this blog post, we will discuss the basics of data science and its importance in business.\n<br><br>\n <strong>What is Data Science? </strong>\n<br>\n Data science is an interdisciplinary field that uses scientific methods, processes, algorithms, and systems to extract knowledge and insights from data. It involves several components such as data collection, data cleaning, data analysis, and data visualization. Data science employs statistical and mathematical models to make predictions, build machine learning models, and automate decision-making processes.\n<br><br>\n <strong>The Basics of Data Science </strong>\n<br>\n <strong>Data Collection:</strong> The first step in data science is to collect relevant data from various sources. This data can be structured or unstructured, and it can come from internal or external sources. The data collected must be accurate, complete, and relevant to the business problem being solved.\n<br><br>\n <strong>Data Cleaning: </strong>Data collected may contain errors, inconsistencies, or missing values. Data cleaning involves removing or correcting these errors to ensure that the data is of high quality and can be used for analysis.\n<br><br>\n <strong>Data Analysis:</strong> Once the data is cleaned, data analysis involves identifying patterns, trends, and relationships within the data. Data analysis employs statistical models and machine learning algorithms to gain insights into the data.\n<br><br>\n <strong>Data Visualization:</strong> Data visualization involves creating visual representations of the data, such as charts, graphs, and maps. Data visualization helps to communicate complex data insights to stakeholders, making it easier to understand and act upon.\n<br><br>\n <strong>The Importance of Data Science in Business</strong> <br>\n\n<strong>Improved Decision-Making: </strong>By analyzing large datasets, data science enables businesses to make data-driven decisions. Data-driven decisions are based on factual information rather than intuition, which improves the accuracy and reliability of decision-making.\n<br><br>\n<strong>Personalized Customer Experiences:</strong> Data science allows businesses to analyze customer behavior, preferences, and purchasing patterns, enabling them to create personalized customer experiences. This improves customer satisfaction and loyalty, leading to increased revenue and profits.\n<br><br>\n<strong>Efficient Operations: </strong>Data science helps businesses optimize their operations by identifying inefficiencies, predicting equipment failures, and reducing downtime. This leads to improved productivity, reduced costs, and increased profitability.\n<br><br>\n Competitive Advantage: By using data science, businesses gain a competitive advantage by understanding market trends, predicting customer behavior, and staying ahead of the competition.\n<br><br>\n<strong>In conclusion </strong> , data science is a critical component of modern business. By extracting insights and knowledge from data, businesses can make informed decisions, create personalized customer experiences, optimize operations, and gain a competitive advantage. As data volumes continue to grow, the demand for data scientists will continue to rise, making data science an essential skill for businesses of all sizes.",
+    "author_name": "Abhirami Aji",
+    "author_desig": "B.Tech CSE S2",
+    "image": "blog/Data-Science.jpg"
+  }
+},
+{
+  "model": "web.blog",
+  "pk": 3,
+  "fields": {
+    "heading": "IT Trends Shaping Our Future",
+    "content": "The world of technology is constantly evolving, and new IT trends emerge each year that shape the way we work, communicate, and live. From artificial intelligence to quantum computing, these trends are transforming industries and creating new opportunities for businesses and individuals alike. In this blog post, we will explore the top 6 IT trends that are shaping our future.\n<br><br>\n <strong>Artificial Intelligence (AI) :</strong>\nAI is one of the most exciting and rapidly growing fields in technology today. It is transforming industries such as healthcare, finance, and manufacturing by enabling machines to learn from data and make intelligent decisions. AI-powered chatbots, virtual assistants, and predictive analytics are just a few examples of how businesses are using AI to improve their operations and customer experience.\n<br><br>\n <strong>Cybersecurity :</strong>\nWith the rise of cyberattacks, cybersecurity has become a top priority for businesses of all sizes. Companies are investing heavily in cybersecurity solutions such as firewalls, encryption, and multi-factor authentication to protect their data from unauthorized access. Cybersecurity professionals are in high demand as businesses seek to prevent and respond to cyber threats.\n<br><br>\n <strong>Cloud Computing :</strong>\nCloud computing has revolutionized the way businesses store, process, and access data. Cloud solutions such as Software as a Service (SaaS), Infrastructure as a Service (IaaS), and Platform as a Service (PaaS) offer flexibility, scalability, and cost savings. As more businesses move to the cloud, the demand for cloud architects and engineers is growing.\n<br><br>\n <strong>Internet of Things (IoT):</strong>\nThe IoT is a network of connected devices that communicate with each other and the internet. It is transforming industries such as healthcare, agriculture, and manufacturing by enabling real-time monitoring and data analysis. Smart homes, wearable devices, and connected cars are just a few examples of how the IoT is changing our daily lives.\n<br><br>\n <strong>Blockchain:</strong>\nBlockchain is a decentralized, digital ledger that enables secure, transparent, and tamper-proof transactions. It has applications in finance, supply chain management, and voting systems. As more businesses explore the potential of blockchain, the demand for blockchain developers and engineers is growing.\n<br><br>\n <strong>Quantum Computing </strong>:\nQuantum computing is a new computing paradigm that uses quantum-mechanical phenomena to perform complex calculations. It has the potential to revolutionize industries such as finance, logistics, and drug discovery. While still in its early stages, quantum computing is a field with enormous potential for growth and innovation.\n<br><br>\nIn <strong>conclusion: </strong> these six IT trends are shaping our future and creating new opportunities for businesses and individuals. From AI and cybersecurity to cloud computing and quantum computing, the world of technology is constantly evolving, and those who stay ahead of the curve will be best positioned to succeed in the digital age.",
+    "author_name": "Arya R",
+    "author_desig": "B.Tech CSE S2",
+    "image": "blog/ittrends.jpeg"
+  }
+},
+{
+  "model": "web.blog",
+  "pk": 4,
+  "fields": {
+    "heading": "Predicting How AI Will Affect Different Industries",
+    "content": "<strong>Introduction:</strong>\nArtificial Intelligence (AI) is a rapidly developing technology that has the potential to transform various industries. With the advancements in AI, businesses across different sectors can now automate processes, make data-driven decisions, and deliver better products and services to their customers. In this blog, we will explore how AI is expected to impact different industries in the near future.\n<br><br>\n<strong>Healthcare Industry:</strong>\nAI has the potential to revolutionize the healthcare industry by improving the speed and accuracy of diagnoses, predicting diseases, and developing more effective treatments. AI can analyze vast amounts of patient data to identify patterns and provide personalized treatment plans. AI-powered systems can also help with drug discovery, medical imaging, and robot-assisted surgeries.\n<br><br>\n<strong>Financial Services Industry:</strong>\nAI can automate many manual and time-consuming tasks in the financial services industry, including fraud detection, risk management, and customer service. AI can also improve investment decisions by analyzing large volumes of data and identifying market trends.\n<br><br>\n<strong>Retail Industry:</strong>\nAI can provide retailers with valuable insights into customer behavior, allowing them to personalize marketing strategies and improve the customer experience. AI-powered chatbots can also handle customer queries and provide recommendations based on customer preferences.\n<br><br>\n<strong>Manufacturing Industry:</strong>\nAI can improve the efficiency and productivity of the manufacturing industry by automating processes and predicting maintenance needs. AI can also help with quality control by analyzing data in real-time and detecting defects early.\n<br><br>\n<strong>Transportation Industry:</strong>\nAI can improve the safety and efficiency of transportation systems by analyzing traffic patterns, predicting maintenance needs, and optimizing routes. AI-powered systems can also help with autonomous driving, reducing the need for human intervention and improving road safety.\n<br><br>\n<strong>Conclusion:</strong>\nAI is already transforming various industries, and it is expected to continue to do so in the near future. Businesses across different sectors can benefit from AI-powered systems by automating processes, making data-driven decisions, and delivering better products and services to their customers. As AI continues to evolve, it will be exciting to see how it transforms various industries and shapes our future.",
+    "author_name": "Aloki Umesh",
+    "author_desig": "B.Tech CSE S2",
+    "image": "blog/aifut.png"
+  }
+},
+{
+  "model": "web.generalbody",
+  "pk": 11,
+  "fields": {
+    "order_number": 1,
+    "name": "NANDA R S",
+    "position": "CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_gb_01_nanda_r_s.jpg"
+  }
+},
+{
+  "model": "web.generalbody",
+  "pk": 12,
+  "fields": {
+    "order_number": 2,
+    "name": "SHAFNA K M",
+    "position": "VICE CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_gb_02_shafna_k_m.jpg"
+  }
+},
+{
+  "model": "web.generalbody",
+  "pk": 13,
+  "fields": {
+    "order_number": 3,
+    "name": "ALAN PAUL JOHN",
+    "position": "SECRETARY",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_gb_03_alan_paul_john.jpg"
+  }
+},
+{
+  "model": "web.generalbody",
+  "pk": 14,
+  "fields": {
+    "order_number": 4,
+    "name": "DEVIKA ANIL",
+    "position": "JOINT SECRETARY",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_gb_04_devika_anil.jpg"
+  }
+},
+{
+  "model": "web.generalbody",
+  "pk": 15,
+  "fields": {
+    "order_number": 5,
+    "name": "NAVEEN MOHAN",
+    "position": "TREASURER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_gb_05_naveen_mohan.jpg"
+  }
+},
+{
+  "model": "web.generalbody",
+  "pk": 16,
+  "fields": {
+    "order_number": 6,
+    "name": "AKSHAY C V",
+    "position": "WEBMASTER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_gb_06_akshay_c_v.jpg"
+  }
+},
+{
+  "model": "web.generalbody",
+  "pk": 17,
+  "fields": {
+    "order_number": 7,
+    "name": "WESLY",
+    "position": "TECH COORDINATOR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_gb_07_wesly.jpg"
+  }
+},
+{
+  "model": "web.generalbody",
+  "pk": 18,
+  "fields": {
+    "order_number": 8,
+    "name": "GAIUK K THOMAS",
+    "position": "LINK REP",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_gb_08_gaiuk_k_thomas.jpg"
+  }
+},
+{
+  "model": "web.generalbody",
+  "pk": 19,
+  "fields": {
+    "order_number": 9,
+    "name": "SANJANA",
+    "position": "MDC",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_gb_09_sanjana.jpg"
+  }
+},
+{
+  "model": "web.generalbody",
+  "pk": 20,
+  "fields": {
+    "order_number": 10,
+    "name": "RENUKAMANI P",
+    "position": "MEDIA HANDLER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_gb_10_renukamani_p.jpg"
+  }
+},
+{
+  "model": "web.comsoc",
+  "pk": 5,
+  "fields": {
+    "order_number": 1,
+    "name": "PRANAV A P",
+    "position": "CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_comsoc_01_pranav_a_p.jpg"
+  }
+},
+{
+  "model": "web.comsoc",
+  "pk": 6,
+  "fields": {
+    "order_number": 2,
+    "name": "JOYAL BLESSON",
+    "position": "VICE CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_comsoc_02_joyal_blesson.jpg"
+  }
+},
+{
+  "model": "web.comsoc",
+  "pk": 7,
+  "fields": {
+    "order_number": 3,
+    "name": "DEVANAND K S",
+    "position": "SECRETARY",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_comsoc_03_devanand_k_s.jpg"
+  }
+},
+{
+  "model": "web.comsoc",
+  "pk": 8,
+  "fields": {
+    "order_number": 4,
+    "name": "FATHIMA LUBABA",
+    "position": "JOINT SECRETARY",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_comsoc_04_fathima_lubaba.jpg"
+  }
+},
+{
+  "model": "web.comsoc",
+  "pk": 9,
+  "fields": {
+    "order_number": 5,
+    "name": "ASHNA BASHEER",
+    "position": "WICE",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_comsoc_05_ashna_basheer.jpg"
+  }
+},
+{
+  "model": "web.wie",
+  "pk": 5,
+  "fields": {
+    "order_number": 1,
+    "name": "ASWANI K K",
+    "position": "CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_wie_01_aswani_k_k.jpg"
+  }
+},
+{
+  "model": "web.wie",
+  "pk": 6,
+  "fields": {
+    "order_number": 2,
+    "name": "AMRITHA M S",
+    "position": "VICE CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_wie_02_amritha_m_s.jpg"
+  }
+},
+{
+  "model": "web.wie",
+  "pk": 7,
+  "fields": {
+    "order_number": 3,
+    "name": "ANAKHA SHAJIMON",
+    "position": "SECRETARY",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_wie_03_anakha_shajimon.jpg"
+  }
+},
+{
+  "model": "web.wie",
+  "pk": 8,
+  "fields": {
+    "order_number": 4,
+    "name": "IRENE ANNA SHIBU",
+    "position": "JOINT SECRETARY",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_wie_04_irene_anna_shibu.jpg"
+  }
+},
+{
+  "model": "web.cs",
+  "pk": 5,
+  "fields": {
+    "order_number": 1,
+    "name": "ADWAITH V",
+    "position": "CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_cs_01_adwaith_v.jpg"
+  }
+},
+{
+  "model": "web.cs",
+  "pk": 6,
+  "fields": {
+    "order_number": 2,
+    "name": "VACHAS K SHAJI",
+    "position": "VICE CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_cs_02_vachas_k_shaji.jpg"
+  }
+},
+{
+  "model": "web.cs",
+  "pk": 7,
+  "fields": {
+    "order_number": 3,
+    "name": "ARUN P S",
+    "position": "SECRETARY",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_cs_03_arun_p_s.jpg"
+  }
+},
+{
+  "model": "web.cs",
+  "pk": 8,
+  "fields": {
+    "order_number": 4,
+    "name": "BAMBINA",
+    "position": "VICE",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_cs_04_bambina.jpg"
+  }
+},
+{
+  "model": "web.cs",
+  "pk": 9,
+  "fields": {
+    "order_number": 5,
+    "name": "LAMINA FAISAL",
+    "position": "WIC",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_cs_05_lamina_faisal.jpg"
+  }
+},
+{
+  "model": "web.sps",
+  "pk": 1,
+  "fields": {
+    "order_number": 1,
+    "name": "ABIN VARGHEESE",
+    "position": "CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sps_01_abin_vargheese.jpg"
+  }
+},
+{
+  "model": "web.sps",
+  "pk": 2,
+  "fields": {
+    "order_number": 2,
+    "name": "ALWIN JOMON",
+    "position": "VICE CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sps_02_alwin_jomon.jpg"
+  }
+},
+{
+  "model": "web.sps",
+  "pk": 3,
+  "fields": {
+    "order_number": 3,
+    "name": "AMAL SUNNY",
+    "position": "SECRETARY",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sps_03_amal_sunny.jpg"
+  }
+},
+{
+  "model": "web.sps",
+  "pk": 4,
+  "fields": {
+    "order_number": 4,
+    "name": "AMAN ROSHDEEN",
+    "position": "LINK REP",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sps_04_aman_roshdeen.jpg"
+  }
+},
+{
+  "model": "web.sps",
+  "pk": 5,
+  "fields": {
+    "order_number": 5,
+    "name": "ANEENA",
+    "position": "WISP",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sps_05_aneena.jpg"
+  }
+},
+{
+  "model": "web.sight",
+  "pk": 1,
+  "fields": {
+    "order_number": 1,
+    "name": "MARIA JAMES",
+    "position": "CHAIR",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sight_01_maria_james.jpg"
+  }
+},
+{
+  "model": "web.sight",
+  "pk": 2,
+  "fields": {
+    "order_number": 2,
+    "name": "ISHA SHAJAHAN",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sight_02_isha_shajahan.jpg"
+  }
+},
+{
+  "model": "web.sight",
+  "pk": 3,
+  "fields": {
+    "order_number": 3,
+    "name": "ALAN SIBICHAN",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sight_03_alan_sibichan.jpg"
+  }
+},
+{
+  "model": "web.sight",
+  "pk": 4,
+  "fields": {
+    "order_number": 4,
+    "name": "SUREJ K SUMESH",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sight_04_surej_k_sumesh.jpg"
+  }
+},
+{
+  "model": "web.sight",
+  "pk": 5,
+  "fields": {
+    "order_number": 5,
+    "name": "MUHAMMED SAHEER",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sight_05_muhammed_saheer.jpg"
+  }
+},
+{
+  "model": "web.sight",
+  "pk": 6,
+  "fields": {
+    "order_number": 6,
+    "name": "ABHINAV KRISHNA RAJ",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_sight_06_abhinav_krishna_raj.jpg"
+  }
+},
+{
+  "model": "web.techteam",
+  "pk": 1,
+  "fields": {
+    "order_number": 1,
+    "name": "WESLY",
+    "position": "LEAD",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_tech_01_wesly.jpg"
+  }
+},
+{
+  "model": "web.techteam",
+  "pk": 2,
+  "fields": {
+    "order_number": 2,
+    "name": "ASWIN RAJAN",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_tech_02_aswin_rajan.jpg"
+  }
+},
+{
+  "model": "web.techteam",
+  "pk": 3,
+  "fields": {
+    "order_number": 3,
+    "name": "VISHNU PRASAD",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_tech_03_vishnu_prasad.jpg"
+  }
+},
+{
+  "model": "web.techteam",
+  "pk": 4,
+  "fields": {
+    "order_number": 4,
+    "name": "NASMIN",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_tech_04_nasmin.jpg"
+  }
+},
+{
+  "model": "web.contentteam",
+  "pk": 1,
+  "fields": {
+    "order_number": 1,
+    "name": "SREENATH K",
+    "position": "LEAD",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_content_01_sreenath_k.jpg"
+  }
+},
+{
+  "model": "web.contentteam",
+  "pk": 2,
+  "fields": {
+    "order_number": 2,
+    "name": "HANNA SHAREEF",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_content_02_hanna_shareef.jpg"
+  }
+},
+{
+  "model": "web.contentteam",
+  "pk": 3,
+  "fields": {
+    "order_number": 3,
+    "name": "IHSANA ILYAS",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_content_03_ihsana_ilyas.jpg"
+  }
+},
+{
+  "model": "web.contentteam",
+  "pk": 4,
+  "fields": {
+    "order_number": 4,
+    "name": "ADHILA KABEER",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_content_04_adhila_kabeer.jpg"
+  }
+},
+{
+  "model": "web.contentteam",
+  "pk": 5,
+  "fields": {
+    "order_number": 5,
+    "name": "NISHANA",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_content_05_nishana.jpg"
+  }
+},
+{
+  "model": "web.publicityteam",
+  "pk": 1,
+  "fields": {
+    "order_number": 1,
+    "name": "ADITHYAN T P",
+    "position": "LEAD",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_publicity_01_adithyan_t_p.jpg"
+  }
+},
+{
+  "model": "web.publicityteam",
+  "pk": 2,
+  "fields": {
+    "order_number": 2,
+    "name": "HANNA MERIN",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_publicity_02_hanna_merin.jpg"
+  }
+},
+{
+  "model": "web.publicityteam",
+  "pk": 3,
+  "fields": {
+    "order_number": 3,
+    "name": "ANAKHA JAYAN",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_publicity_03_anakha_jayan.jpg"
+  }
+},
+{
+  "model": "web.publicityteam",
+  "pk": 4,
+  "fields": {
+    "order_number": 4,
+    "name": "ADINAN AZEEZ KT",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_publicity_04_adinan_azeez_kt.jpg"
+  }
+},
+{
+  "model": "web.designteam",
+  "pk": 1,
+  "fields": {
+    "order_number": 1,
+    "name": "HARIKRISHNA E S",
+    "position": "LEAD",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_design_01_harikrishna_e_s.jpg"
+  }
+},
+{
+  "model": "web.designteam",
+  "pk": 2,
+  "fields": {
+    "order_number": 2,
+    "name": "NOEL BIJU",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_design_02_noel_biju.jpg"
+  }
+},
+{
+  "model": "web.designteam",
+  "pk": 3,
+  "fields": {
+    "order_number": 3,
+    "name": "NIDHAN MUJEEB",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_design_03_nidhan_mujeeb.jpg"
+  }
+},
+{
+  "model": "web.designteam",
+  "pk": 4,
+  "fields": {
+    "order_number": 4,
+    "name": "MUHAMMED AKMAL",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_design_04_muhammed_akmal.jpg"
+  }
+},
+{
+  "model": "web.designteam",
+  "pk": 5,
+  "fields": {
+    "order_number": 5,
+    "name": "GOPIKA ASHOK",
+    "position": "MEMBER",
+    "linkedin_link": "#",
+    "picture": "blog/execom26_design_05_gopika_ashok.jpg"
+  }
+}
+]

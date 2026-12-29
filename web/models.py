@@ -94,3 +94,63 @@ class SPS(models.Model):
 
     def __str__(self):
          return self.position
+
+
+class SIGHT(models.Model):
+    id = models.AutoField(primary_key=True)
+    order_number = models.IntegerField(null=True)
+    name = models.TextField(null=False)
+    position = models.TextField(null=False)
+    linkedin_link = models.TextField(null=False, default="#")
+    picture = models.ImageField(upload_to='blog/', validators=[FileExtensionValidator(['jpg', 'jpeg', 'png'])], help_text='Upload images in jpg or png format', null=True)
+
+    def __str__(self):
+        return f"{self.name} - {self.position}"
+
+
+class TechTeam(models.Model):
+    id = models.AutoField(primary_key=True)
+    order_number = models.IntegerField(null=True)
+    name = models.TextField(null=False)
+    position = models.TextField(null=False)
+    linkedin_link = models.TextField(null=False, default="#")
+    picture = models.ImageField(upload_to='blog/', validators=[FileExtensionValidator(['jpg', 'jpeg', 'png'])], help_text='Upload images in jpg or png format', null=True)
+
+    def __str__(self):
+        return f"{self.name} - {self.position}"
+
+
+class ContentTeam(models.Model):
+    id = models.AutoField(primary_key=True)
+    order_number = models.IntegerField(null=True)
+    name = models.TextField(null=False)
+    position = models.TextField(null=False)
+    linkedin_link = models.TextField(null=False, default="#")
+    picture = models.ImageField(upload_to='blog/', validators=[FileExtensionValidator(['jpg', 'jpeg', 'png'])], help_text='Upload images in jpg or png format', null=True)
+
+    def __str__(self):
+        return f"{self.name} - {self.position}"
+
+
+class PublicityTeam(models.Model):
+    id = models.AutoField(primary_key=True)
+    order_number = models.IntegerField(null=True)
+    name = models.TextField(null=False)
+    position = models.TextField(null=False)
+    linkedin_link = models.TextField(null=False, default="#")
+    picture = models.ImageField(upload_to='blog/', validators=[FileExtensionValidator(['jpg', 'jpeg', 'png'])], help_text='Upload images in jpg or png format', null=True)
+
+    def __str__(self):
+        return f"{self.name} - {self.position}"
+
+
+class DesignTeam(models.Model):
+    id = models.AutoField(primary_key=True)
+    order_number = models.IntegerField(null=True)
+    name = models.TextField(null=False)
+    position = models.TextField(null=False)
+    linkedin_link = models.TextField(null=False, default="#")
+    picture = models.ImageField(upload_to='blog/', validators=[FileExtensionValidator(['jpg', 'jpeg', 'png'])], help_text='Upload images in jpg or png format', null=True)
+
+    def __str__(self):
+        return f"{self.name} - {self.position}"

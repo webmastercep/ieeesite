@@ -3,96 +3,47 @@
 
 {% block content %}
 <div class="exe-body">
-    <div class="exe-con uk-align-center">
-        <h2 class="uk-text-center exe-head">GENERAL BODY</h2>
-        <div class="uk-grid-small uk-child-width-1-2@s uk-child-width-1-3@m uk-text-center uk-margin-small-right" uk-grid>
-            {% for member in gb %}
-            <div>
-                <div class="uk-card uk-card-default" id="exe-card">
-                    <div class="uk-card-media-top">
-                        <img src="{{member.picture.url}}" alt="" width="100%">
-                    </div>
-                    <div class="uk-card-body">
-                        <p class="uk-card-title exe-name">{{member.name}}</p>
-                        <p class="exe-pos">{{member.position}}</p>
-                        <a href="{{member.linkedin_link}}" target="_blank"><img src="{% static 'images/linkedin-exe.svg' %}" alt="" width="28px"></a>
-                    </div>
-                </div>
-            </div>
-            {% endfor %}
-        </div>
+    <div class="exe-con">
+        <header class="exe-hero">
+            <h1 class="exe-page-title">EXECOM '26</h1>
+            <p class="exe-page-subtitle">IEEE Student Branch &bull; College of Engineering Poonjar</p>
+        </header>
 
-        <h2 class="uk-text-center exe-head">COMPUTER SOCIETY</h2>
-        <div class="uk-grid-small uk-child-width-1-2@s uk-child-width-1-3@m uk-text-center uk-margin-small-right" uk-grid>
-            {% for member in cs %}
-            <div>
-                <div class="uk-card uk-card-default" id="exe-card">
-                    <div class="uk-card-media-top">
-                        <img src="{{member.picture.url}}" alt="" width="100%">
-                    </div>
-                    <div class="uk-card-body">
-                        <p class="uk-card-title exe-name">{{member.name}}</p>
+        {% for section_title, members in sections %}
+        {% if members %}
+        <section class="exe-section" aria-labelledby="exe-sec-{{ forloop.counter }}">
+            <h2 class="exe-head" id="exe-sec-{{ forloop.counter }}">{{ section_title }}</h2>
+            <div class="exe-grid">
+                {% for member in members %}
+                <article class="exe-card">
+                    {% if member.picture %}
+                    <img
+                        src="{{member.picture.url}}?v=4"
+                        alt="{{member.name}} — {{member.position}}"
+                        class="exe-photo"
+                        width="900"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    {% endif %}
+                    <hgroup class="exe-info">
+                        <h3 class="exe-name">{{member.name}}</h3>
                         <p class="exe-pos">{{member.position}}</p>
-                        <a href="{{member.linkedin_link}}" target="_blank"><img src="{% static 'images/linkedin-exe.svg' %}" alt="" width="28px"></a>
-                    </div>
-                </div>
+                    </hgroup>
+                    {% if member.linkedin_link and member.linkedin_link != '#' %}
+                    <footer class="exe-actions">
+                        <a href="{{member.linkedin_link}}" target="_blank" rel="noopener noreferrer" aria-label="{{member.name}} on LinkedIn">
+                            <img src="{% static 'images/linkedin-exe.svg' %}" alt="" width="24" height="24">
+                        </a>
+                    </footer>
+                    {% endif %}
+                </article>
+                {% endfor %}
             </div>
-            {% endfor %}
-        </div>
-
-        <h2 class="uk-text-center exe-head">COMMUNICATIONS SOCIETY</h2>
-        <div class="uk-grid-small uk-child-width-1-2@s uk-child-width-1-3@m uk-text-center uk-margin-small-right" uk-grid>
-            {% for member in comsoc %}
-            <div>
-                <div class="uk-card uk-card-default" id="exe-card">
-                    <div class="uk-card-media-top">
-                        <img src="{{member.picture.url}}" alt="" width="100%">
-                    </div>
-                    <div class="uk-card-body">
-                        <p class="uk-card-title exe-name">{{member.name}}</p>
-                        <p class="exe-pos">{{member.position}}</p>
-                        <a href="{{member.linkedin_link}}" target="_blank"><img src="{% static 'images/linkedin-exe.svg' %}" alt="" width="28px"></a>
-                    </div>
-                </div>
-            </div>
-            {% endfor %}
-        </div>
-
-        <h2 class="uk-text-center exe-head">SIGNAL PROCESSING SOCIETY</h2>
-        <div class="uk-grid-small uk-child-width-1-2@s uk-child-width-1-3@m uk-text-center uk-margin-small-right" uk-grid>
-            {% for member in sps %}
-            <div>
-                <div class="uk-card uk-card-default" id="exe-card">
-                    <div class="uk-card-media-top">
-                        <img src="{{member.picture.url}}" alt="" width="100%">
-                    </div>
-                    <div class="uk-card-body">
-                        <p class="uk-card-title exe-name">{{member.name}}</p>
-                        <p class="exe-pos">{{member.position}}</p>
-                        <a href="{{member.linkedin_link}}" target="_blank"><img src="{% static 'images/linkedin-exe.svg' %}" alt="" width="28px"></a>
-                    </div>
-                </div>
-            </div>
-            {% endfor %}
-        </div>
-
-        <h2 class="uk-text-center exe-head">WOMEN IN ENGINEERNING</h2>
-        <div class="uk-grid-small uk-child-width-1-2@s uk-child-width-1-3@m uk-text-center uk-margin-small-right" uk-grid>
-            {% for member in wie %}
-            <div>
-                <div class="uk-card uk-card-default" id="exe-card">
-                    <div class="uk-card-media-top">
-                        <img src="{{member.picture.url}}" alt="" width="100%">
-                    </div>
-                    <div class="uk-card-body">
-                        <p class="uk-card-title exe-name">{{member.name}}</p>
-                        <p class="exe-pos">{{member.position}}</p>
-                        <a href="{{member.linkedin_link}}" target="_blank"><img src="{% static 'images/linkedin-exe.svg' %}" alt="" width="28px"></a>
-                    </div>
-                </div>
-            </div>
-            {% endfor %}
-        </div>
+        </section>
+        {% endif %}
+        {% endfor %}
     </div>
 </div>
 {% endblock %}

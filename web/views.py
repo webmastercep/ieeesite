@@ -1,16 +1,45 @@
 
+from pathlib import Path
+
 from django.conf import settings
 from django.http import Http404
-from django.shortcuts import render
+from django.shortcuts import get_object_or_404, render
+from django.utils._os import safe_join
 from django.views.static import serve
 
-from .models import Blog, ComSoc, CS, Event, GeneralBody, Photo, Poster, SPS, WIE
+from .models import (
+    Blog,
+    ComSoc,
+    ContentTeam,
+    CS,
+    DesignTeam,
+    Event,
+    GeneralBody,
+    Photo,
+    Poster,
+    PublicityTeam,
+    SIGHT,
+    SPS,
+    TechTeam,
+    WIE,
+)
 
 
 def public_media(request, path):
     if not getattr(settings, 'SERVE_MEDIA', False):
         raise Http404('Media serving is disabled.')
-    return serve(request, path, document_root=settings.MEDIA_ROOT, show_indexes=False)
+    roots = [Path(settings.MEDIA_ROOT)]
+    bundled_media = Path(settings.BASE_DIR) / 'media'
+    if bundled_media != roots[0]:
+        roots.append(bundled_media)
+    for root in roots:
+        try:
+            candidate = Path(safe_join(str(root), path))
+        except Exception:
+            raise Http404('Invalid media path.')
+        if candidate.is_file():
+            return serve(request, path, document_root=root, show_indexes=False)
+    raise Http404('Media file not found.')
 
 
 def home(request):
@@ -26,7 +55,11 @@ def events(request):
 
 
 def eventdetails(request, ev_id):
-    event = Event.objects.get(id=ev_id)
+    try:
+        event_pk = int(ev_id)
+    except (TypeError, ValueError):
+        raise Http404('Event not found.')
+    event = get_object_or_404(Event, id=event_pk)
     return render(request, 'eventdetail.html', {'event': event})
 
 
@@ -36,17 +69,35 @@ def blog(request):
 
 
 def showblog(request, bl_id):
-    blogs = Blog.objects.get(id=bl_id)
+    try:
+        blog_pk = int(bl_id)
+    except (TypeError, ValueError):
+        raise Http404('Blog post not found.')
+    blogs = get_object_or_404(Blog, id=blog_pk)
     return render(request, 'showblog.html', {'blog': blogs})
 
 
 def execom(request):
-    gb = GeneralBody.objects.all().order_by('order_number')
-    comsoc = ComSoc.objects.all().order_by('order_number')
-    cs = CS.objects.all().order_by('order_number')
-    sps = SPS.objects.all().order_by('order_number')
-    wie = WIE.objects.all().order_by('order_number')
-    return render(request, 'execom.html', {'gb': gb, 'comsoc': comsoc, 'cs': cs, 'sps': sps, 'wie': wie})
+    sections = [
+        ('GENERAL BODY', GeneralBody.objects.all().order_by('order_number')),
+        ('WOMEN IN ENGINEERING', WIE.objects.all().order_by('order_number')),
+        ('COMMUNICATIONS SOCIETY', ComSoc.objects.all().order_by('order_number')),
+        ('COMPUTER SOCIETY', CS.objects.all().order_by('order_number')),
+        ('SIGNAL PROCESSING SOCIETY', SPS.objects.all().order_by('order_number')),
+        ('SIGHT TEAM', SIGHT.objects.all().order_by('order_number')),
+        ('TECH TEAM', TechTeam.objects.all().order_by('order_number')),
+        ('CONTENT TEAM', ContentTeam.objects.all().order_by('order_number')),
+        ('PUBLICITY TEAM', PublicityTeam.objects.all().order_by('order_number')),
+        ('DESIGN TEAM', DesignTeam.objects.all().order_by('order_number')),
+    ]
+    return render(request, 'execom.html', {
+        'sections': sections,
+        'gb': sections[0][1],
+        'wie': sections[1][1],
+        'comsoc': sections[2][1],
+        'cs': sections[3][1],
+        'sps': sections[4][1],
+    })
 
 
 def warn(request):

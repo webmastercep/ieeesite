@@ -8,9 +8,25 @@ from .models import Blog, Event, Photo, Poster
 
 
 class SiteSmokeTests(TestCase):
+    def test_home_page_loads(self):
+        response = self.client.get('/')
+        self.assertEqual(response.status_code, 200)
+
+    def test_execom_page_loads(self):
+        response = self.client.get('/execom')
+        self.assertEqual(response.status_code, 200)
+
     def test_construction_page_loads(self):
         response = self.client.get('/construction')
         self.assertEqual(response.status_code, 200)
+
+    def test_missing_event_returns_404(self):
+        self.assertEqual(self.client.get('/events/999999').status_code, 404)
+        self.assertEqual(self.client.get('/events/not-an-id').status_code, 404)
+
+    def test_missing_blog_returns_404(self):
+        self.assertEqual(self.client.get('/blog/999999').status_code, 404)
+        self.assertEqual(self.client.get('/blog/not-an-id').status_code, 404)
 
     def test_admin_redirects_for_anonymous_user(self):
         response = self.client.get('/admin/')
@@ -32,6 +48,15 @@ class MediaServingTests(TestCase):
 
 
 class TemplateContextRegressionTests(TestCase):
+    def setUp(self):
+        self._tmpdir = TemporaryDirectory()
+        self._media_override = override_settings(MEDIA_ROOT=Path(self._tmpdir.name))
+        self._media_override.enable()
+
+    def tearDown(self):
+        self._media_override.disable()
+        self._tmpdir.cleanup()
+
     def _image_file(self, name):
         return SimpleUploadedFile(name, b'filecontent', content_type='image/jpeg')
 
@@ -62,3 +87,8 @@ class TemplateContextRegressionTests(TestCase):
         response = self.client.get('/')
         self.assertContains(response, poster.image.url)
         self.assertContains(response, photo.image.url)
+
+    def test_home_page_falls_back_to_static_media_when_db_empty(self):
+        response = self.client.get('/')
+        self.assertContains(response, '/static/images/p1.png')
+        self.assertContains(response, '/static/images/1.JPG')

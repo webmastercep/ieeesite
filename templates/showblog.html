@@ -6,7 +6,9 @@
         <h2 class="blog-full-title">{{blog.heading}}</h2>
         <h4 class="blog-full-author">By <strong>{{blog.author_name}}</strong></h4>
         <h6 class="blog-full-desig"><strong>{{blog.author_desig}}</strong></h6>
+        {% if blog.image %}
         <img src="{{blog.image.url}}" alt="">
+        {% endif %}
         <p class="blog-full-content">{% autoescape off %}{{blog.content}}{% endautoescape %}</p>
     </div>
 </div>

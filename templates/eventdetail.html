@@ -4,7 +4,9 @@
 <h2 class="uk-text-center uk-text-bold">{{event.name}}</h2>
     <div class="event-detail-con uk-align-center">
             <div class="uk-margin-small-right uk-margin-small-left">
+            {% if event.image %}
             <img src="{{event.image.url}}" alt="" class="event-image">
+            {% endif %}
         <p class="uk-margin-small-right uk-margin-small-left">{% autoescape off %}{{event.long_desc}} {% endautoescape %}</p>
         {% if event.is_registration_open %}
             <div class="uk-margin-medium-left">

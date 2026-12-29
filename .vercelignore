@@ -1,0 +1,16 @@
+.git/
+.github/
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.env
+.env.*
+.env.local
+db.sqlite3
+*.sqlite3
+docs/
+Dockerfile
+.dockerignore
+docker-compose*.yml
