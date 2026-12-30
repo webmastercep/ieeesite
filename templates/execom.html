@@ -5,8 +5,8 @@
 <div class="exe-body">
     <div class="exe-con">
         <header class="exe-hero">
-            <h1 class="exe-page-title">EXECOM '26</h1>
-            <p class="exe-page-subtitle">IEEE Student Branch &bull; College of Engineering Poonjar</p>
+            <h1 class="exe-page-title">{{ execom_title|default:"EXECOM '26" }}</h1>
+            <p class="exe-page-subtitle">{{ execom_subtitle|default:"IEEE Student Branch • College of Engineering Poonjar" }}</p>
         </header>
 
         {% for section_title, members in sections %}
@@ -16,9 +16,9 @@
             <div class="exe-grid">
                 {% for member in members %}
                 <article class="exe-card">
-                    {% if member.picture %}
+                    {% if member.picture_url %}
                     <img
-                        src="{{member.picture.url}}?v=4"
+                        src="{{member.picture_url}}"
                         alt="{{member.name}} — {{member.position}}"
                         class="exe-photo"
                         width="900"

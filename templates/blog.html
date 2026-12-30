@@ -16,8 +16,8 @@
                     <h4 class="blog-au">By<br>{{item.author_name}}<br>{{item.author_desig}}</h4>
                 </div>
                 <div  class="uk-width-2-3@s">
-                    {% if item.image %}
-                    <a href="/blog/{{item.id}}"><img src="{{item.image.url}}" alt="" width="100%" id="blog-image"></a>
+                    {% if item.image_url %}
+                    <a href="/blog/{{item.id}}"><img src="{{item.image_url}}" alt="{{item.alt|default:item.heading}}" width="100%" id="blog-image"></a>
                     {% endif %}
                 </div>
             </div>

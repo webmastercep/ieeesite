@@ -8,6 +8,19 @@ import dj_database_url
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+# Load local .env file when present (stdlib-only, does not override existing env vars)
+_dotenv_path = BASE_DIR / '.env'
+if _dotenv_path.is_file():
+    for _raw_line in _dotenv_path.read_text(encoding='utf-8').splitlines():
+        _line = _raw_line.strip()
+        if not _line or _line.startswith('#') or '=' not in _line:
+            continue
+        _key, _val = _line.split('=', 1)
+        _key = _key.strip()
+        _val = _val.strip().strip('"').strip("'")
+        if _key and _key not in os.environ:
+            os.environ[_key] = _val
+
 SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', 'django-insecure-u)2mz(it+@feq%nzl_ajnw&2y(d1alqw@2v(ny^tw3r1$#e=!i')
 DEBUG = os.environ.get('DJANGO_DEBUG', 'False').lower() == 'true'
 IS_VERCEL = os.environ.get('VERCEL') == '1'
@@ -146,6 +159,14 @@ STORAGES = {
 }
 
 SERVE_MEDIA = os.environ.get('DJANGO_SERVE_MEDIA', 'true' if IS_VERCEL else 'False').lower() == 'true'
+
+# Joint Sanity CMS configuration (shared with IHRD CE Poonjar website)
+SANITY_PROJECT_ID = os.environ.get('SANITY_PROJECT_ID', '').strip()
+SANITY_DATASET = os.environ.get('SANITY_DATASET', 'production').strip() or 'production'
+SANITY_API_VERSION = os.environ.get('SANITY_API_VERSION', '2025-02-19').strip() or '2025-02-19'
+SANITY_API_TOKEN = os.environ.get('SANITY_API_TOKEN', '').strip()
+SANITY_USE_CDN = os.environ.get('SANITY_USE_CDN', 'true').lower() == 'true'
+SANITY_CACHE_TTL = int(os.environ.get('SANITY_CACHE_TTL', '0' if DEBUG else '60'))
 
 if IS_VERCEL:
     MEDIA_ROOT.mkdir(parents=True, exist_ok=True)

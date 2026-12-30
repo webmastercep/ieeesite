@@ -7,15 +7,15 @@
         {% for item in events %}
         <div>
             <div class="uk-card uk-card-default">
-                {% if item.image %}
+                {% if item.image_url %}
                 <div class="uk-card-media-top">
-                    <img src="{{item.image.url}}" alt="" width="100%">
+                    <img src="{{item.image_url}}" alt="{{item.alt|default:item.name}}" width="100%">
                 </div>
                 {% endif %}
                 <div class="uk-card-body">
                     <h6 class="uk-card-title">{{item.name}}</h6>
                     <p>{{item.short_des}}</p>
-                    <a href="events/{{item.id}}"><h5 class="uk-text-bolder">Learn more</h5></a>
+                    <a href="/events/{{item.id}}"><h5 class="uk-text-bolder">Learn more</h5></a>
                 </div>
             </div>
         </div>

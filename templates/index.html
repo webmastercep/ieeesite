@@ -71,7 +71,7 @@
                 
             </div>
             <div class="uk-overlay uk-position-center-left uk-margin-small-right" id="qu">
-                <p>ADVANCING TECHNOLOGY FOR <br>HUMANITY</p>
+                <p>{% if site.heroQuote %}{{ site.heroQuote }}{% else %}ADVANCING TECHNOLOGY FOR <br>HUMANITY{% endif %}</p>
             </div>
             <div id="offcanvas-overlay" uk-offcanvas="overlay: true">
                 <div class="uk-offcanvas-bar">
@@ -146,7 +146,7 @@
                     <ul class="uk-slideshow-items">
                         {% for item in posters %}
                             <li>
-                                <img src="{{item.image.url}}" alt="" width="100%">
+                                <img src="{{item.image_url}}" alt="{{item.alt|default:''}}" width="100%">
                             </li>
                         {% empty %}
                             <li><img src="{% static 'images/p1.png' %}" alt="" width="100%"></li>
@@ -167,7 +167,7 @@
                     <ul class="uk-slideshow-items">
                         {% for item in photos %}
                             <li>
-                                <img src="{{item.image.url}}" alt="" width="100%">
+                                <img src="{{item.image_url}}" alt="{{item.alt|default:''}}" width="100%">
                             </li>
                         {% empty %}
                             <li><img src="{% static 'images/1.JPG' %}" alt="" width="100%"></li>
@@ -191,18 +191,18 @@
         <div class="uk-child-width-expand@s uk-grid-collapse uk-margin-small-right" uk-grid>
             <div class="uk-grid-item-match">
                 <div class="uk-card uk-card-default uk-card-body">
-                    <h3>COLLEGE OF ENGINEERNING POONJAR</h3>
+                    <h3>{{ site.aboutCollegeHeading|default:"COLLEGE OF ENGINEERNING POONJAR" }}</h3>
                     <p>
-                        College of Engineering Poonjar,CEP is an engineering institute in Kerala, India, established by the Government of Kerala under the aegis of the Institute of Human Resources Development (IHRD) in 2000. Till the completion of 2014 admissions, the college was affiliated to Cochin University of Science and Technology and currently, since 2015, it is affiliated to the APJ Abdul Kalam Technological University and the courses are recognised by the All India Council for Technical Education.
+                        {% if site.aboutCollegeText %}{{ site.aboutCollegeText }}{% else %}College of Engineering Poonjar,CEP is an engineering institute in Kerala, India, established by the Government of Kerala under the aegis of the Institute of Human Resources Development (IHRD) in 2000. Till the completion of 2014 admissions, the college was affiliated to Cochin University of Science and Technology and currently, since 2015, it is affiliated to the APJ Abdul Kalam Technological University and the courses are recognised by the All India Council for Technical Education.{% endif %}
                     </p>
                     <a href="http://www.cep.ac.in/" target="_blank"><button class="uk-button uk-button-primary uk-align-right">Know More</button></a>
                 </div>
              </div>
             <div class="uk-card uk-card-default uk-card-body">
-                <h3>ABOUT IEEE CEP SB</h3>
+                <h3>{{ site.aboutIeeeHeading|default:"ABOUT IEEE CEP SB" }}</h3>
                 <p class="uk-margin-small-right">
-                    IEEE Student Branch College of Engineering  Poonjar (STB05341) , sustaining all the strategies proposed by the IEEE society from the beginning of 2014 .This branch falls in the KOCHI HUB of IEEE LINK(Local Integrated Network of Kerala IEEE Students).The tremendous participation for this branch at this present condition gives a fascinating future for the growth of IEEE society with workshops, adamant and creative ideas and so on. 
-                    The student branch conducts regular activities like seminars, Paper presentations, Technical talks and Awareness Programs.
+                    {% if site.aboutIeeeText %}{{ site.aboutIeeeText }}{% else %}IEEE Student Branch College of Engineering  Poonjar (STB05341) , sustaining all the strategies proposed by the IEEE society from the beginning of 2014 .This branch falls in the KOCHI HUB of IEEE LINK(Local Integrated Network of Kerala IEEE Students).The tremendous participation for this branch at this present condition gives a fascinating future for the growth of IEEE society with workshops, adamant and creative ideas and so on. 
+                    The student branch conducts regular activities like seminars, Paper presentations, Technical talks and Awareness Programs.{% endif %}
                 </p>
                 <a href="https://www.ieee.org/membership/join/index.html?WT.mc_id=hc_join" target="_blank"><button class="uk-button uk-button-primary uk-align-right uk-margin-medium-right">JOIN IEEE</button></a>
             </div>
