@@ -165,8 +165,8 @@ SANITY_PROJECT_ID = os.environ.get('SANITY_PROJECT_ID', '').strip()
 SANITY_DATASET = os.environ.get('SANITY_DATASET', 'production').strip() or 'production'
 SANITY_API_VERSION = os.environ.get('SANITY_API_VERSION', '2025-02-19').strip() or '2025-02-19'
 SANITY_API_TOKEN = os.environ.get('SANITY_API_TOKEN', '').strip()
-SANITY_USE_CDN = os.environ.get('SANITY_USE_CDN', 'true').lower() == 'true'
-SANITY_CACHE_TTL = int(os.environ.get('SANITY_CACHE_TTL', '0' if DEBUG else '60'))
+SANITY_USE_CDN = os.environ.get('SANITY_USE_CDN', 'false').lower() == 'true'
+SANITY_CACHE_TTL = int(os.environ.get('SANITY_CACHE_TTL', '0' if DEBUG else '5'))
 
 if IS_VERCEL:
     MEDIA_ROOT.mkdir(parents=True, exist_ok=True)
