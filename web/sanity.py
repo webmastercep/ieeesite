@@ -202,14 +202,14 @@ def fetch_home_data() -> dict[str, Any] | None:
         copyrightText
       },
       "posters": *[_type == "ieeePoster" && isActive != false && defined(image.asset)]
-        | order(priority asc, _createdAt desc)[0...10]{
+        | order(orderRank asc, priority asc, _createdAt desc)[0...10]{
           _id,
           title,
           "image_url": image.asset->url,
           "alt": coalesce(image.alt, title, "")
         },
       "photos": *[_type == "ieeePhoto" && isActive != false && defined(image.asset)]
-        | order(priority asc, _createdAt desc)[0...16]{
+        | order(orderRank asc, priority asc, _createdAt desc)[0...16]{
           _id,
           caption,
           "image_url": image.asset->url,
@@ -311,7 +311,7 @@ def fetch_execom() -> dict[str, Any] | None:
         pageSubtitle
       },
       "sections": *[_type == "ieeeExecomSection" && isActive != false]
-        | order(priority asc, title asc){
+        | order(orderRank asc, priority asc, title asc){
           _id,
           title,
           priority,
@@ -321,7 +321,7 @@ def fetch_execom() -> dict[str, Any] | None:
             && section._ref == ^._id
             && defined(position._ref)
             && position->isActive != false
-          ] | order(coalesce(priorityOverride, position->priority, 999) asc, name asc){
+          ] | order(position->orderRank asc, coalesce(priorityOverride, position->priority, 999) asc, name asc){
             _id,
             name,
             "position": coalesce(customPositionLabel, position->title),
